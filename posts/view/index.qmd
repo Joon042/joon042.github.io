@@ -29,7 +29,26 @@ $$\sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p} \frac{1}{1 - p^{-s}}$$
 
 # Section 3
 The derivation of the Gamma function was always unsatisfactory.  
-I think I'll research it myself.  
+I think I'll look into it myself.  
 The Gamma function is in some sense the "natural" way of extending the factorial.  
 The factorial written with an exclanation mark, $n!$, is a function
-defined for the natural numbers as the product of
+defined for the natural numbers as the product of ever natural number from 1 up to n.  
+That is
+$$
+n! = \prod_{k = 1}^{n} k = 1 \times 2 \times \cdots \times (n - 1) \times n
+$$  
+We can see that n! is defined inductively that is we can equivalently give n! as so.
+\begin{align*}
+&1! = 1\\
+&\text{and}\\
+&n! = n \times (n-1)!
+\end{align*}
+
+The characteristic behaviour of the function then is that last line right there. $n! = n \times (n-1)!$ from this we can easily see that $0! = 1$.  
+This is because if $n! = n \times (n-1)!$ and by definition $1! = 1$ then
+\begin{align*}
+1! &= 1 \times (1 - 1)! = 1 \times 0! = 1\\
+\therefore 0! &= 1
+\end{align*}  
+From this we can also see that if there is a natural extention even to the integers that function would have to "blow up" at every negative integer, flipping signs each time.  
+Why? Because of that inductive hallmark $n! = n \times (n - 1)!$ and the fact that $0! = 1$.

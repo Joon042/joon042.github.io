@@ -18,7 +18,7 @@
     "href": "posts/char_three/three.html",
     "title": "Chariklo",
     "section": "",
-    "text": "Analysis\nThe ejected material is imparted with the angular velocity of the main body and is released at the surface. With these two piece of information we can determine its apoapsis. Given ejection velocity \\(v_{0}\\) we see that\n\\[\\begin{align*}\n-\\frac{GMm}{R}\\ +\\ \\frac{m v_{0}}{2}\\ &=\\ -\\frac{GMm}{r_{max}}\\ +\\ \\frac{mv}{2}\\\\\n&\\text{and}\\\\\nR v_{0}\\ &=\\ r_{max} v\n\\end{align*}\\]\nby conservation of energy and momentum respectively. Where \\(G\\) is the universal gravitational constant, \\(R\\) is the radius of the asteroid, \\(M\\) is its mass, \\(v\\) the velocity at apoapsis, and \\(r_{max}\\) the distance from the center to the apoapsis.\nSolving this system of equations we see that \\[\\begin{align*}\nr_{max} &= \\frac{R^{2} v_{0}^{2}}{-2GM + R v_{0}^{2}}\\\\\nv &= \\frac{2GM - R v_{0}^{2}}{R v_{0}}\n\\end{align*}\\]\n\n\n\nsolving it in mathematica"
+    "text": "Analysis\nThe ejected material is imparted with the angular velocity of the main body and is released at the surface. With these two piece of information we can determine its apoapsis. Given ejection velocity \\(v_{0}\\) we see that\n\\[\\begin{align*}\n-\\frac{GMm}{R}\\ +\\ \\frac{m v_{0}^{2}}{2}\\ &=\\ -\\frac{GMm}{r_{max}}\\ +\\ \\frac{mv^{2}}{2}\\\\\n&\\text{and}\\\\\nR v_{0}\\ &=\\ r_{max} v\n\\end{align*}\\]\nby conservation of energy and momentum respectively. Where \\(G\\) is the universal gravitational constant, \\(R\\) is the radius of the asteroid, \\(M\\) is its mass, \\(v\\) the velocity at apoapsis, and \\(r_{max}\\) the distance from the center to the apoapsis.\nSolving this system of equations we see that \\[\\begin{align*}\nr_{max} &= \\frac{R^{2} v_{0}^{2}}{-2GM + R v_{0}^{2}}\\\\\nv &= \\frac{2GM - R v_{0}^{2}}{R v_{0}}\n\\end{align*}\\]\n\n\n\nsolving it in mathematica"
   },
   {
     "objectID": "posts/proof1/index.html",
@@ -61,6 +61,13 @@
     "title": "The Sum of a Magic Square of Squares Can’t Be an Even-Power",
     "section": "For Odd Powers",
     "text": "For Odd Powers\nA similar proof was thought of for all odd powers, but after further inspection the proof failed, thus, there isn’t one for all odd powers.\nIn fact, contrary to expectations any odd power can’t be disproven to be the sum only leverging the irrationality of \\(\\sqrt{3}\\). There might be other ways of disproving specific odd powers of all odd powers all together.\nThough, I haven’t, yet, been successful in finding them."
+  },
+  {
+    "objectID": "posts/char_four/four.html",
+    "href": "posts/char_four/four.html",
+    "title": "Chariklo",
+    "section": "",
+    "text": "Geometry\nThis page is about some basic geometry of the situation. The relevant geometry is that of a circle and two ellipses sharing its center and foci, technically one focus for each ellipse. Unfortunately, since we have physics to get to, the geometry will be played fast and loose."
   },
   {
     "objectID": "posts/intro/index.html",

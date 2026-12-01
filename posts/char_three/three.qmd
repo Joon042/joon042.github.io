@@ -11,7 +11,7 @@ The ejected material is imparted with the angular velocity of the main body and
 is released at the surface. With these two piece of information we can
 determine its apoapsis. Given ejection velocity $v_{0}$ we see that  
 \begin{align*}
--\frac{GMm}{R}\ +\ \frac{m v_{0}}{2}\ &=\ -\frac{GMm}{r_{max}}\ +\ \frac{mv}{2}\\
+-\frac{GMm}{R}\ +\ \frac{m v_{0}^{2}}{2}\ &=\ -\frac{GMm}{r_{max}}\ +\ \frac{mv^{2}}{2}\\
 &\text{and}\\
 R v_{0}\ &=\ r_{max} v
 \end{align*}  
@@ -26,5 +26,3 @@ v &= \frac{2GM - R v_{0}^{2}}{R v_{0}}
 \end{align*}  
 
 ![solving it in mathematica](picture3-1.png)
-
-
