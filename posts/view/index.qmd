@@ -47,7 +47,7 @@ We can see that n! is defined inductively that is we can equivalently give n! as
 The characteristic behaviour of the function then is that last line right there. $n! = n \times (n-1)!$ from this we can easily see that $0! = 1$.  
 This is because if $n! = n \times (n-1)!$ and by definition $1! = 1$ then
 \begin{align*}
-1! &= 1 \times (1 - 1)! = 1 \times 0! = 1\\
+1! = 1 \times (1 - 1)! &= 1 \times 0! = 1\\
 \therefore 0! &= 1
 \end{align*}  
 From this we can also see that if there is a natural extention even to the integers that function would have to "blow up" at every negative integer, flipping signs each time.  
