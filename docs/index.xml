@@ -181,8 +181,8 @@ The next few pages will be dedicated to some inquiry into this hypothesis.</p>
 
 <section id="motivation" class="level1">
 <h1>Motivation</h1>
-<p>After looking at the results from the code. One can guess that there isn’t a 3x3 magic square of squares whose sum is a perfect square. At first this seemed very hard to prove. However, this couldn’t be further from the case as there is a common property shared by all 3 by 3 magic squares, squares of squares or not, that makes the proof laughably simple. That its sum is equal to 3 times the number in the center. With this simple fact there is an elementary proof which leverages the irrationality of the square root of 3.<br>
-But first, we’ll have to prove that the sum of any 3x3 magic square really is 3 times its center number</p>
+<p>After looking at the results from the code. One can guess that there isn’t a 3x3 magic square of squares whose sum is a perfect square. At first this seemed very hard to prove. However, this couldn’t be further from the case as there is a common property shared by all 3 by 3 magic squares, squares of squares or not, that makes the proof laughably simple. That its sum is equal to 3 times the number in the center. With this simple fact there is an elementary proof by contradiction that leverages the irrationality of the square root of 3.<br>
+But first, we’ll have to prove the fun fact and the irrationality of <img src="https://latex.codecogs.com/png.latex?%5Csqrt%7B3%7D">.</p>
 <section id="the-proof-for-the-fun-fact" class="level2">
 <h2 class="anchored" data-anchor-id="the-proof-for-the-fun-fact">The Proof for the Fun Fact</h2>
 <p>For any 3 by 3 magic square the sum is equal to 3 times its center value. This surprising is pretty simple to prove. First, an arbitrary 3x3 magic square: <img src="https://latex.codecogs.com/png.latex?%0A%5Cbegin%7Barray%7D%7Bc%7Cc%7Cc%7D%0AA%20&amp;%20B%20&amp;%20C%20%5C%5C%20%5Chline%0AD%20&amp;%20E%20&amp;%20F%20%5C%5C%20%5Chline%0AG%20&amp;%20H%20&amp;%20I%0A%5Cend%7Barray%7D%0A"><br>
