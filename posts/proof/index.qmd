@@ -90,13 +90,14 @@ Thus,
 q &= 3m\\
 \frac{p}{q} = &\frac{3n}{3m} = \frac{n}{m}
 \end{align*}
+
 Therefore, if $\sqrt{3}$ could be written as a rational number, then it could
 always be written as a rational number with strictly smaller parts ad infinitum.
 This seems fine, but this is actually not fine.  
-Remember that the set of natural numbers with the standard numeric ordering $\leq$ is a well-ordered set, 
+Remember that the set of natural numbers with the standard numeric ordering $\lt$ is a well-ordered set, 
 meaning that every non-empty subset contains a least element. This implies that
-*no* rational number can have its parts be a strictly descending chain at infinitum.  
-Thus, by way of contradiction, the $\sqrt{3}$ can't be rational.
+*no* rational number can have its parts be a strictly descending chain of numbers ad infinitum.  
+Thus, by way of contradiction, $\sqrt{3}$ can't be rational.
 
 
 ## The Proof for Squares
