@@ -12,4 +12,13 @@ This page is about some basic geometry of the situation.
 The relevant geometry is that of a circle and two ellipses sharing its center
 and foci, technically one focus for each ellipse.
 Unfortunately, since we have physics to get to, the geometry will be played fast and loose.
+The picture below will show us all there is to know.
 
+![a graphical picture of the orbits drawn in desmos](picture4-1.png)
+
+See that all the ellipses, the lines, and the circles are all symmetric about the line $y = x$.  
+This is everything we need to know. From this we can deduce, or just handwave
+away, that the angles each one of the tangent line of the ellipse makes with
+the tangent line of the larger circle are equal. That is the acute ngle made by the
+blue line and purple are equal to the acute angle made by the red line and purple.
+And moreover that this angle is determined by the angle made by the two semimajor axes of the ellipses.

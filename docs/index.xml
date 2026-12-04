@@ -10,7 +10,26 @@
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Mon, 09 Nov 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 15:00:00 GMT</lastBuildDate>
+<item>
+  <title>Chariklo</title>
+  <dc:creator>Hyun Joon</dc:creator>
+  <link>https://your-website-url.example.com/posts/char_five/five.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>#Momentum Analysis</p>
+
+
+
+ ]]></description>
+  <category>chariklo</category>
+  <guid>https://your-website-url.example.com/posts/char_five/five.html</guid>
+  <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Chariklo</title>
   <dc:creator>Hyun Joon</dc:creator>
@@ -23,7 +42,15 @@
 
 <section id="geometry" class="level1">
 <h1>Geometry</h1>
-<p>This page is about some basic geometry of the situation. The relevant geometry is that of a circle and two ellipses sharing its center and foci, technically one focus for each ellipse. Unfortunately, since we have physics to get to, the geometry will be played fast and loose.</p>
+<p>This page is about some basic geometry of the situation. The relevant geometry is that of a circle and two ellipses sharing its center and foci, technically one focus for each ellipse. Unfortunately, since we have physics to get to, the geometry will be played fast and loose. The picture below will show us all there is to know.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://your-website-url.example.com/posts/char_four/picture4-1.png" class="img-fluid figure-img"></p>
+<figcaption>a graphical picture of the orbits drawn in desmos</figcaption>
+</figure>
+</div>
+<p>See that all the ellipses, the lines, and the circles are all symmetric about the line <img src="https://latex.codecogs.com/png.latex?y%20=%20x">.<br>
+This is everything we need to know. From this we can deduce, or just handwave away, that the angles each one of the tangent line of the ellipse makes with the tangent line of the larger circle are equal. That is the acute ngle made by the blue line and purple are equal to the acute angle made by the red line and purple. And moreover that this angle is determined by the angle made by the two semimajor axes of the ellipses.</p>
 
 
 </section>

@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../styles.css">
 </head>
@@ -159,7 +188,15 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="geometry" class="level1">
 <h1>Geometry</h1>
-<p>This page is about some basic geometry of the situation. The relevant geometry is that of a circle and two ellipses sharing its center and foci, technically one focus for each ellipse. Unfortunately, since we have physics to get to, the geometry will be played fast and loose.</p>
+<p>This page is about some basic geometry of the situation. The relevant geometry is that of a circle and two ellipses sharing its center and foci, technically one focus for each ellipse. Unfortunately, since we have physics to get to, the geometry will be played fast and loose. The picture below will show us all there is to know.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="picture4-1.png" class="img-fluid figure-img"></p>
+<figcaption>a graphical picture of the orbits drawn in desmos</figcaption>
+</figure>
+</div>
+<p>See that all the ellipses, the lines, and the circles are all symmetric about the line <span class="math inline">\(y = x\)</span>.<br>
+This is everything we need to know. From this we can deduce, or just handwave away, that the angles each one of the tangent line of the ellipse makes with the tangent line of the larger circle are equal. That is the acute ngle made by the blue line and purple are equal to the acute angle made by the red line and purple. And moreover that this angle is determined by the angle made by the two semimajor axes of the ellipses.</p>
 
 
 </section>

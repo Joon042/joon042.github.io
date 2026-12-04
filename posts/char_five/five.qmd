@@ -1,0 +1,9 @@
+---
+title: "Chariklo"
+author: "Hyun Joon"
+date: "2026-12-04"
+categories: ["chariklo"]
+format: html
+---
+
+#Momentum Analysis
