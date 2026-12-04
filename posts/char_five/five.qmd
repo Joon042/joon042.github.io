@@ -8,3 +8,5 @@ format: html
 
 
 # Momentum Analysis
+Remember that momentum and energy are conserved here with the geometric
+symmetry we can analyze how the rings might have formed.
