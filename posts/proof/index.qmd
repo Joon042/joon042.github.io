@@ -13,8 +13,7 @@ At first this seemed very hard to prove. However, this couldn't be further from
 the case as there is a common property shared by all 3 by 3 magic squares,
 squares of squares or not, that makes the proof laughably simple.
 That its sum is equal to 3 times the number in the center.
-With this simple fact a simple proof by contradiction would seem to work best,
-for we leverage the irrationality of the square root of 3.  
+With this simple fact there is an elementary proof which leverages the irrationality of the square root of 3.  
 But first, we'll have to prove that the sum of any 3x3 magic square really is 3 times its center number
 
 ## The Proof for the Fun Fact
