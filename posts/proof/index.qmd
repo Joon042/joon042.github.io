@@ -7,15 +7,20 @@ format: html
 ---
 
 # Motivation
-After looking at the results from the code. One can guess that there isn't a 3x3 magic square of squares whose sum is a perfect square.
-At first this seemed very hard to prove, well that is until a fun fact about all 3 by 3 magic squares share
+After looking at the results from the code. One can guess that there isn't a
+3x3 magic square of squares whose sum is a perfect square.
+At first this seemed very hard to prove. However, this couldn't be further from
+the case as there is a common property shared by all 3 by 3 magic squares,
+squares of squares or not, that makes the proof laughably simple.
 That its sum is equal to 3 times the number in the center.
-With this simple fact a simple proof by contradiction would seem to work best, for we leverage the irrationality of the square root of 3.  
+With this simple fact a simple proof by contradiction would seem to work best,
+for we leverage the irrationality of the square root of 3.  
 But first, we'll have to prove that the sum of any 3x3 magic square really is 3 times its center number
 
 ## The Proof for the Fun Fact
 
-For any 3 by 3 magic square the sum is equal to 3 times its center value. This surprising is pretty simple to prove.
+For any 3 by 3 magic square the sum is equal to 3 times its center value. This
+surprising is pretty simple to prove.
 First, an arbitrary 3x3 magic square:
 $$
 \begin{array}{c|c|c}
@@ -24,7 +29,8 @@ D & E & F \\ \hline
 G & H & I
 \end{array}
 $$  
-Now because this is a magic square its elements, in each row, column, and diagonal, when summed adds to a single value. Let's call this value S.  
+Now because this is a magic square its elements, in each row, column, and
+diagonal, when summed adds to a single value. Let's call this value S.  
 \begin{align*}
 &\text{So, we have}\\
 &A + B + C = S,\ D + E + F = S,\ G + H + I = S\ \text{for each row}\\

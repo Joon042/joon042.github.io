@@ -44,11 +44,19 @@ We can see that n! is defined inductively that is we can equivalently give n! as
 &n! = n \times (n-1)!
 \end{align*}
 
-The characteristic behaviour of the function then is that last line right there. $n! = n \times (n-1)!$ from this we can easily see that $0! = 1$.  
+The characteristic behaviour of the function then is that last line right there.
+$n! = n \times (n-1)!$ from this we can easily see that $0! = 1$.  
 This is because if $n! = n \times (n-1)!$ and by definition $1! = 1$ then
 \begin{align*}
 1! = 1 \times (1 - 1)! &= 1 \times 0! = 1\\
 \therefore 0! &= 1
 \end{align*}  
-From this we can also see that if there is a natural extention even to the integers that function would have to "blow up" at every negative integer, flipping signs each time.  
-Why? Because of that inductive hallmark $n! = n \times (n - 1)!$ and the fact that $0! = 1$.
+From this we can also see that if there is a natural extention, even to the integers,
+that function must "blow up" at every negative integer, flipping signs each time.  
+Why? Because of that inductive hallmark $n! = n \times (n - 1)!$ and the fact
+that $0! = 1$.  
+Thus, if $(-1)!$ did exist, it would mean that there is a number such
+that $1 = 0 \times (-1)!$ which is clearly absurd. And since every other
+negative factorial would similarly reduce to $1 = 0 \times \text{something}$, we
+can see that upto sign flips on the negative integers this natural extension, if
+it did exist, ought to "blow up" at these inputs.

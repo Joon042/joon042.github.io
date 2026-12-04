@@ -23,7 +23,7 @@
 
 <section id="momentum-analysis" class="level1">
 <h1>Momentum Analysis</h1>
-<p>Remember that momentum and energy are conserved here with the geometric symmetry we can analyze how the rings might have formed.</p>
+<p>Remember that momentum and energy are conserved, combined with the geometric symmetry we can analyze how the rings might have formed.</p>
 
 
 </section>
@@ -172,7 +172,7 @@ The next few pages will be dedicated to some inquiry into this hypothesis.</p>
 <item>
   <title>The Sum of a Magic Square of Squares Can’t Be an Even-Power</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/proof1/</link>
+  <link>https://your-website-url.example.com/posts/proof/</link>
   <description><![CDATA[ 
 
 
@@ -181,7 +181,7 @@ The next few pages will be dedicated to some inquiry into this hypothesis.</p>
 
 <section id="motivation" class="level1">
 <h1>Motivation</h1>
-<p>After looking at the results from the code. One can guess that there isn’t a 3x3 magic square of squares whose sum is a perfect square. At first this seemed very hard to prove, well that is until a fun fact about all 3 by 3 magic squares share That its sum is equal to 3 times the number in the center. With this simple fact a simple proof by contradiction would seem to work best, for we leverage the irrationality of the square root of 3.<br>
+<p>After looking at the results from the code. One can guess that there isn’t a 3x3 magic square of squares whose sum is a perfect square. At first this seemed very hard to prove. However, this couldn’t be further from the case as there is a common property shared by all 3 by 3 magic squares, squares of squares or not, that makes the proof laughably simple. That its sum is equal to 3 times the number in the center. With this simple fact a simple proof by contradiction would seem to work best, for we leverage the irrationality of the square root of 3.<br>
 But first, we’ll have to prove that the sum of any 3x3 magic square really is 3 times its center number</p>
 <section id="the-proof-for-the-fun-fact" class="level2">
 <h2 class="anchored" data-anchor-id="the-proof-for-the-fun-fact">The Proof for the Fun Fact</h2>
@@ -256,7 +256,7 @@ Though, I haven’t, yet, been successful in finding them.</p>
 
  ]]></description>
   <category>magic squares</category>
-  <guid>https://your-website-url.example.com/posts/proof1/</guid>
+  <guid>https://your-website-url.example.com/posts/proof/</guid>
   <pubDate>Sat, 09 May 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
@@ -3552,8 +3552,9 @@ That is <img src="https://latex.codecogs.com/png.latex?%0An!%20=%20%5Cprod_%7Bk%
 We can see that n! is defined inductively that is we can equivalently give n! as so. <img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Balign*%7D%0A&amp;1!%20=%201%5C%5C%0A&amp;%5Ctext%7Band%7D%5C%5C%0A&amp;n!%20=%20n%20%5Ctimes%20(n-1)!%0A%5Cend%7Balign*%7D"></p>
 <p>The characteristic behaviour of the function then is that last line right there. <img src="https://latex.codecogs.com/png.latex?n!%20=%20n%20%5Ctimes%20(n-1)!"> from this we can easily see that <img src="https://latex.codecogs.com/png.latex?0!%20=%201">.<br>
 This is because if <img src="https://latex.codecogs.com/png.latex?n!%20=%20n%20%5Ctimes%20(n-1)!"> and by definition <img src="https://latex.codecogs.com/png.latex?1!%20=%201"> then <img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Balign*%7D%0A1!%20=%201%20%5Ctimes%20(1%20-%201)!%20&amp;=%201%20%5Ctimes%200!%20=%201%5C%5C%0A%5Ctherefore%200!%20&amp;=%201%0A%5Cend%7Balign*%7D"><br>
-From this we can also see that if there is a natural extention even to the integers that function would have to “blow up” at every negative integer, flipping signs each time.<br>
-Why? Because of that inductive hallmark <img src="https://latex.codecogs.com/png.latex?n!%20=%20n%20%5Ctimes%20(n%20-%201)!"> and the fact that <img src="https://latex.codecogs.com/png.latex?0!%20=%201">.</p>
+From this we can also see that if there is a natural extention, even to the integers, that function must “blow up” at every negative integer, flipping signs each time.<br>
+Why? Because of that inductive hallmark <img src="https://latex.codecogs.com/png.latex?n!%20=%20n%20%5Ctimes%20(n%20-%201)!"> and the fact that <img src="https://latex.codecogs.com/png.latex?0!%20=%201">.<br>
+Thus, if <img src="https://latex.codecogs.com/png.latex?(-1)!"> did exist, it would mean that there is a number such that <img src="https://latex.codecogs.com/png.latex?1%20=%200%20%5Ctimes%20(-1)!"> which is clearly absurd. And since every other negative factorial would similarly reduce to <img src="https://latex.codecogs.com/png.latex?1%20=%200%20%5Ctimes%20%5Ctext%7Bsomething%7D">, we can see that upto sign flips on the negative integers this natural extension, if it did exist, ought to “blow up” at these inputs.</p>
 
 
 </section>
