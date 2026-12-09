@@ -203,18 +203,19 @@ Pretty unremarkable.(if you ask me)</p>
 <section id="section-2" class="level1">
 <h1>Section 2</h1>
 <p>Mathematical expressions. (finally something significant)<br>
-The famous Euler product formula. <span class="math display">\[\sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p} \frac{1}{1 - p^{-s}}\]</span></p>
+The famous Euler product formula. <span class="math display">\[\sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p} \frac{1}{1 - p^{-s}}\]</span> Personally, I think this is the most beautiful equation in mathematics, even more so than <span class="math inline">\(e^{i \pi} + 1 = 0\)</span>, but what do I know?</p>
 </section>
 <section id="section-3" class="level1">
 <h1>Section 3</h1>
 <p>The derivation of the Gamma function was always unsatisfactory.<br>
 I think I’ll look into it myself.<br>
-The Gamma function is in some sense the “natural” way of extending the factorial.<br>
+After hours of research and conversing with AIs I think I have come up with something I feel satisfactory.</p>
+<p>The Gamma function is in some sense the “natural” way of extending the factorial.<br>
 The factorial written with an exclanation mark, <span class="math inline">\(n!\)</span>, is a function defined for the natural numbers as the product of ever natural number from 1 up to n.<br>
 That is <span class="math display">\[
 n! = \prod_{k = 1}^{n} k = 1 \times 2 \times \cdots \times (n - 1) \times n
 \]</span><br>
-We can see that n! is defined inductively that is we can equivalently give n! as so. <span class="math display">\[\begin{align*}
+We can see that n! could equivalently be defined inductively that is we can equivalently give n! as so. <span class="math display">\[\begin{align*}
 &amp;1! = 1\\
 &amp;\text{and}\\
 &amp;n! = n \times (n-1)!
@@ -223,10 +224,197 @@ We can see that n! is defined inductively that is we can equivalently give n! as
 This is because if <span class="math inline">\(n! = n \times (n-1)!\)</span> and by definition <span class="math inline">\(1! = 1\)</span> then <span class="math display">\[\begin{align*}
 1! = 1 \times (1 - 1)! &amp;= 1 \times 0! = 1\\
 \therefore 0! &amp;= 1
+\end{align*}\]</span></p>
+<p>From this we can also see that if there is a natural extention, even to the integers, that function must “blow up” at every negative integer, flipping signs each time.<br>
+Why?<br>
+Because of that inductive hallmark <span class="math inline">\(n! = n \times (n - 1)!\)</span> and the fact that <span class="math inline">\(0! = 1\)</span>.<br>
+Thus, if a finite <span class="math inline">\((-1)!\)</span> did exist, it would mean that there is a number such that <span class="math inline">\(1 = 0 \times (-1)!\)</span> which is clearly absurd. And since every other negative factorial would similarly reduce to <span class="math inline">\(1 = 0 \times \text{something}\)</span>, we can see that upto sign flips on the negative integers this natural extension, if it did exist, ought to “blow up” at these points.</p>
+<p>So, from these results we see that if this natural extension does exist, let’s call it <span class="math inline">\(F\)</span> for function, then it should have the following properties. <span class="math display">\[\begin{align*}
+&amp;F(1) = 1\\
+&amp;F(x) = x F(x - 1)\ \forall x \in \mathbb{R} \setminus \mathbb{Z}^{-}
+\end{align*}\]</span> where <span class="math inline">\(\mathbb{Z}^{-} = \{x \in \mathbb{Z}\ |\ x &lt; 0\}\)</span>, obviously.</p>
+<p>Interjection, I just learned that this extension that agrees with the factorial directly is actually Gauss’s <span class="math inline">\(\Pi\)</span> and not the commonly used <span class="math inline">\(\Gamma\)</span>. Then again the <span class="math inline">\(\Gamma\)</span> is just <span class="math inline">\((n - 1)!\)</span>, so I’ll just find out <span class="math inline">\(\Pi\)</span> and slide it by one unit to the right manually.</p>
+<p>Now that that detail is settled, let’s get back to deriving the gamma, I mean pi function. To get a formula for this Pi function let us first look at the factorial and how fast it grows. Since that should give us a nice starting point for finding our function.<br>
+The factorial grows faster than an exponential and slower than a super exponential. A super exponential is a function that looks like <span class="math inline">\(n^{n}\)</span>.<br>
+So, it’d look something like, <span class="math display">\[
+\lim\limits_{n \to \infty} \frac{n!}{e^{n}} = \infty,\ \lim\limits_{n \to \infty} \frac{n!}{n^{n}} = 0
+\]</span> that is this was a long way of saying that the factorial grows like the factorial.</p>
+<p>So, then how should we put a bound on the factorial?<br>
+The answer is with the factorial. Look at this expression <span class="math inline">\((n + m)!\)</span> for a fixed number <span class="math inline">\(m\)</span>, that expression can be expressed in an equivalent but different form: <span class="math inline">\(n!(n + 1)(n + 2)(n + 3) \cdots (n + m)\)</span>.</p>
+<p>Nothing has changed? Well, look again. If we have a fixed number as we assumed, then the part that comes after the exclamation mark can be written as a polynomial of degree <span class="math inline">\(m\)</span>, whose leading coefficient is <span class="math inline">\(1\)</span>.<br>
+That is of the form <span class="math inline">\(n!(n^{m} + \text{something})\)</span>.<br>
+This means that, for some fixed <span class="math inline">\(m\)</span>, <span class="math inline">\((n + m)!\)</span> grows something like <span class="math inline">\(n!(n + 1)^{m}\)</span>!</p>
+<p>That means the limit equality below is true. <span class="math display">\[
+\lim\limits_{n \to \infty} \frac{n!(n + 1)^{m}}{(n + m)!} = 1
+\]</span><br>
+More rigorously, <span class="math display">\[\begin{align*}
+&amp;\lim\limits_{n \to \infty} \frac{n!(n + 1)^{m}}{(n + m)!}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{n!(n + 1)^{m}}{n!(n + 1)(n + 2) \cdots (n + m)}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{(n + 1)^{m}}{(n + 1)(n + 2) \cdots (n + m)}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{(n + 1)^{m} \times \frac{1}{n^{m}}}{(n + 1)(n + 2) \cdots (n + m) \times \frac{1}{n^{m}}}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{1 + \frac{1}{n}\left( \text{something} \right)}{1 + \frac{1}{n}\left( \text{something} \right)}\\
+=\ &amp;1
+\end{align*}\]</span></p>
+<p>There is a very good question now.<br>
+“So what?”<br>
+The so what question. There is this cool limit about how fast a factorial grows so what? Well we can use this to give an actual definition for the factorial for all complex numbers! Surprise! Okay here’s how it goes. That limits holds for a fixed number <span class="math inline">\(m\)</span>, but because it is fixed it is a constant term in the limit. Hence, we can control it in just the right way to sneak out the factorial.<br>
+First, write the limit. <span class="math display">\[
+\lim\limits_{n \to \infty} \frac{n!(n + 1)^{m}}{(n + m)!} = 1
+\]</span><br>
+Then, realize the same trick we used to “factor” <span class="math inline">\(n!\)</span> in the demoninator can be used to just as well “factor” <span class="math inline">\(m!\)</span> instead. <span class="math display">\[
+\lim\limits_{n \to \infty} \frac{n!(n + 1)^{m}}{m!(m + 1)(m + 2)(m + 3) \cdots (m + n)} = 1
+\]</span><br>
+Now exploit the fact that <span class="math inline">\(m\)</span> is a constant and take it out of the limit. <span class="math display">\[
+\frac{1}{m!} \lim\limits_{n \to \infty} \frac{n!(n + 1)^{m}}{(m + 1)(m + 2)(m + 3) \cdots (m + n)} = 1
+\]</span><br>
+Multiply both sides by <span class="math inline">\(m!\)</span>, badaboom badabang see that we recover <span class="math inline">\(m!\)</span> without the need for <span class="math inline">\(m\)</span> to be a natural number. <span class="math display">\[
+\lim\limits_{n \to \infty} \frac{n!(n + 1)^{m}}{(m + 1)(m + 2)(m + 3) \cdots (m + n)} = m!
+\]</span><br>
+Now, simply define the factorial for a complex number say, <span class="math inline">\(z\)</span>, to be this limit. <span class="math display">\[
+z! := \lim\limits_{n \to \infty} \frac{n!(n + 1)^{z}}{(z + 1)(z + 2)(z + 3) \cdots (z + n)}
+\]</span></p>
+<p>Two problems one that’s not how we actually define the gamma(or pi) function, and it looks ugly.<br>
+I mean just look at this mess. <span class="math display">\[
+\lim\limits_{n \to \infty} \frac{n!(n + 1)^{z}}{(z + 1)(z + 2)(z + 3) \cdots (z + n)}
+\]</span> What even is this!<br>
+Let’s do a little tidy up a bit. <span class="math display">\[\begin{align*}
+&amp;\lim\limits_{n \to \infty} \frac{n!(n + 1)^{z}}{(z + 1)(z + 2)(z + 3) \cdots (z + n)}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{n!(n + 1)^{z}}{(1 + z)(2 + z)(3 + z) \cdots (n + z)}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{(n + 1)^{z}}{\frac{(1 + z)(2 + z)(3 + z) \cdots (n + z)}{n!}}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{(n + 1)^{z}}{\frac{(1 + z)(2 + z)(3 + z) \cdots (n + z)}{1 \times 2 \times 3 \times \cdots \times n}}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{(n + 1)^{z}}{(1 + \frac{z}{1})(1 + \frac{z}{2})(1 + \frac{z}{3}) \cdots (1 + \frac{z}{n})}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{(\frac{2}{1} \times \frac{3}{2} \times \frac{4}{3} \times \cdots \times \frac{n + 1}{n})^{z}}
+{(1 + \frac{z}{1})(1 + \frac{z}{2})(1 + \frac{z}{3}) \cdots (1 + \frac{z}{n})}\\
+=\ &amp;\lim\limits_{n \to \infty} \frac{\left(1 + \frac{1}{1} \right)^{z} \left(1 + \frac{1}{2} \right)^{z} \left(1 + \frac{1}{3} \right)^{z} \cdots \left(1 + \frac{1}{n} \right)^{z}}
+{(1 + \frac{z}{1})(1 + \frac{z}{2})(1 + \frac{z}{3}) \cdots (1 + \frac{z}{n})}\\
+=\ &amp;\lim\limits_{n \to \infty} \left(\frac{\left(1 + \frac{1}{1} \right)^{z}}{1 + \frac{z}{1}} \right) \left(\frac{\left(1 + \frac{1}{2} \right)^{z}}{1 + \frac{z}{2}} \right)
+\left(\frac{\left(1 + \frac{1}{3} \right)^{z}}{1 + \frac{z}{3}} \right) \cdots \left(\frac{\left(1 + \frac{1}{n} \right)^{z}}{1 + \frac{z}{n}} \right)\\
+=\ &amp;\lim\limits_{n \to \infty} \prod\limits_{k = 1}^{n} \left(\frac{\left(1 + \frac{1}{k} \right)^{z}}{1 + \frac{z}{k}} \right)\\
+=\ &amp;\prod\limits_{k = 1}^{\infty} \left(\frac{\left(1 + \frac{1}{k} \right)^{z}}{1 + \frac{z}{k}} \right)
+\end{align*}\]</span></p>
+<p>Ah, much better, and look! From this infinite product formula we can see that this extended definition does “blow up” on the negative integers because the denominator becomes zero!</p>
+<p>As for the common definition of the gamma/pi function which uses the integral, it is derivable from this definition, but we’ll need help.<br>
+Whose help?<br>
+From this integral. <span class="math display">\[
+\int_{0}^{1} x^{a}(1 - x)^{n} \,dx
+\]</span><br>
+Why this integral? Because if you have a fixed number n the integral unfolds to <span class="math display">\[
+\frac{n!}{(a + 1)(a + 2)(a + 3) \cdots (a + n)(a + n + 1)}
+\]</span><br>
+If you thought up of our ugly limit definition then good news you’re a mathematician!<br>
+Yes, we’ll use that fraction to put the integral into our definition to get out the common integral form of the gamma/pi function.</p>
+<p>But first we have to prove that for all natural numbers(including zero this time) that formula really holds. It’s not a hard proof; we use induction. Oooh~<br>
+Here we go.<br>
+We want to prove <span class="math display">\[
+\forall n \in \mathbb{N}_{0},\ I_{n} = \frac{n!}{(a + 1)(a + 2)(a + 3) \cdots (a + n)(a + n + 1)}
+\]</span> Where, <span class="math inline">\(\mathbb{N}_{0}\)</span> is <span class="math inline">\(\{x \in \mathbb{Z} | x \geq 0 \}\)</span>, obviously. And <span class="math display">\[I_{n} := \int_{0}^{1} x^{a}(1 - x)^{n} \,dx\]</span></p>
+<p>First, check the base case <span class="math display">\[\begin{align*}
+I_{0} &amp;= \int_{0}^{1} x^{a}(1 - x)^{0} \,dx\\
+      &amp;= \int_{0}^{1} x^{a} \,dx\\
+      &amp;= \left. \frac{x^{a + 1}}{a + 1} \right|_{0}^{1}\\
+      &amp;= \frac{1}{a + 1}
 \end{align*}\]</span><br>
-From this we can also see that if there is a natural extention, even to the integers, that function must “blow up” at every negative integer, flipping signs each time.<br>
-Why? Because of that inductive hallmark <span class="math inline">\(n! = n \times (n - 1)!\)</span> and the fact that <span class="math inline">\(0! = 1\)</span>.<br>
-Thus, if <span class="math inline">\((-1)!\)</span> did exist, it would mean that there is a number such that <span class="math inline">\(1 = 0 \times (-1)!\)</span> which is clearly absurd. And since every other negative factorial would similarly reduce to <span class="math inline">\(1 = 0 \times \text{something}\)</span>, we can see that upto sign flips on the negative integers this natural extension, if it did exist, ought to “blow up” at these inputs.</p>
+Checks out.</p>
+<p>Second, assume the induction hypothesis <span class="math display">\[
+I_{n} = \frac{n!}{(a + 1)(a + 2)(a + 3) \cdots (a + n)(a + n + 1)}
+\]</span> and do the induction step. <span class="math display">\[\begin{align*}
+I_{n + 1} &amp;= \int_{0}^{1} x^a(1 - x)^{n + 1} \,dx\\
+          &amp;= \left. \frac{x^{a + 1}}{a + 1} (1 - x)^{n + 1} \right|_{0}^{1}\ +\ \int_{0}^{1} \frac{x^{a + 1}}{a + 1} (n + 1)(1 - x)^{n} \,dx\\
+          &amp;= \frac{n + 1}{a + 1} \int_{0}^{1} x^{a}(1 - x)^{n}x \,dx\\
+          &amp;= \frac{n + 1}{a + 1} \int_{0}^{1} x^{a}(1 - x)^{n}(1 - (1 - x)) \,dx\\
+          &amp;= \frac{n + 1}{a + 1} \int_{0}^{1} x^{a}(1 - x)^{n} - x^{a}(1 - x)^{n + 1} \, dx\\
+          &amp;= \frac{n + 1}{a + 1} \left(\int_{0}^{1} x^{a}(1 - x)^{n} \,dx - \int_{0}^{1} x^{a}(1 - x)^{n + 1} \,dx \right)\\
+          &amp;= \frac{n + 1}{a + 1} \left( I_{n} - I_{n + 1} \right)\\
+\Rightarrow\ I_{n + 1} &amp;= \frac{n + 1}{a + 1} \left( I_{n} - I_{n + 1} \right)\\
+\Rightarrow\ I_{n + 1} &amp;= \frac{n + 1}{a + 1}I_{n} - \frac{n + 1}{a + 1}I_{n + 1}\\
+\Rightarrow\ \left(1 + \frac{n + 1}{a + 1} \right)I_{n + 1} &amp;= \frac{n + 1}{a + 1}I_{n}\\
+\Rightarrow\ \frac{a + 1 + n + 1}{a + 1}I_{n + 1} &amp;= \frac{n + 1}{a + 1}I_{n}\\
+\Rightarrow\ (a + n + 2)I_{n + 1} &amp;= (n + 1)I_{n}\\
+\Rightarrow\ I_{n + 1} &amp;= \frac{n + 1}{a + n + 2}I_{n}\\
+\end{align*}\]</span></p>
+<p>Now we finally use the induction hypothesis <span class="math display">\[
+I_{n} = \frac{n!}{(a + 1)(a + 2)(a + 3) \cdots (a + n)(a + n + 1)}
+\]</span> Hence, <span class="math display">\[\begin{align*}
+I_{n + 1} &amp;= \frac{n + 1}{a + n + 2}I_{n}\\
+          &amp;= \frac{(n + 1) \times n!}{(a + 1)(a + 2)(a + 3) \cdots (a + n)(a + n + 1)(a + n + 2)}\\
+          &amp;= \frac{(n + 1)!}{(a + 1)(a + 2)(a + 3) \cdots (a + n + 1)(a + n + 2)}
+\end{align*}\]</span></p>
+<p><span class="math display">\[
+\therefore\ \forall n \in \mathbb{N}_{0},\ I_{n} := \int_{0}^{1} x^{a}(1 - x)^{n} \,dx = \frac{n!}{(a + 1)(a + 2)(a + 3) \cdots (a + n)(a + n + 1)}
+\]</span></p>
+<p>Phew, that was a lot. We’re almost done, sort of.</p>
+<p>So, now that we have this formula let’s finally use it to get the famous formula for the gamma/pi function.<br>
+Okay, so <span class="math display">\[
+\int_{0}^{1} x^{a}(1 - x)^{n} \,dx = \frac{n!}{(a + 1)(a + 2)(a + 3) \cdots (a + n + 1)}
+\]</span></p>
+<p>now substitute <span class="math inline">\(n = N + 1\)</span> and <span class="math inline">\(a = z\)</span> <span class="math display">\[
+\int_{0}^{1} x^{z}(1 - x)^{N - 1} \,dx = \frac{(N - 1)!}{(z + 1)(z + 2)(z + 3) \cdots (z + N)}
+\]</span></p>
+<p>multiply both sides by <span class="math inline">\(N\)</span> <span class="math display">\[
+N \int_{0}^{1} x^{z}(1 - x)^{N - 1} \,dx = \frac{N!}{(z + 1)(z + 2)(z + 3) \cdots (z + N)}
+\]</span></p>
+<p>recall the ugly limit definition for the factorial of a complex number <span class="math display">\[
+z! := \lim\limits_{N \to \infty} \frac{N!(N + 1)^{z}}{(z + 1)(z + 2)(z + 3) \cdots (z + N)}
+\]</span></p>
+<p>suggestively rewrite the limit and substitute the integral <span class="math display">\[
+\lim\limits_{N \to \infty} \frac{(N + 1)^{z}N!}{(z + 1)(z + 2)(z + 3) \cdots (z + N)} = \lim\limits_{N \to \infty} (N + 1)^{z}N \int_{0}^{1} x^{z}(1 - x)^{N - 1} \,dx
+\]</span></p>
+<p>Then do a u-substitution where <span class="math inline">\(u = (N + 1)x\)</span> and simplify <span class="math display">\[\begin{align*}
+\lim\limits_{N \to \infty} (N + 1)^{z}N \int_{0}^{1} x^{z}(1 - x)^{N - 1} \,dx
+&amp;= \lim\limits_{N \to \infty} (N + 1)^{z}N \int_{0}^{N + 1} \left(\frac{u}{N + 1} \right)^{z} \left(1 - \frac{u}{N + 1} \right)^{N - 1}\frac{1}{N + 1} \,du\\
+&amp;= \lim\limits_{N \to \infty} (N + 1)^{z}N \int_{0}^{N + 1} u^{z} \left(1 - \frac{u}{N + 1} \right)^{N - 1} \left(\frac{1}{N + 1} \right)^{z + 1} \,du\\
+&amp;= \lim\limits_{N \to \infty} N(N + 1)^{z} \left(\frac{1}{N + 1} \right)^{z + 1} \int_{0}^{N + 1} u^{z} \left(1 - \frac{u}{N + 1} \right)^{N - 1} \,du\\
+&amp;= \lim\limits_{N \to \infty} \frac{N}{N + 1} \int_{0}^{N + 1} u^{z} \left(1 - \frac{u}{N + 1} \right)^{N - 1} \,du
+\end{align*}\]</span></p>
+<p>At this point we might as well be done.<br>
+Intuitively, that limit and integral should literally be the famous gamma/pi integral formula <span class="math display">\[
+\int_{0}^{\infty} u^{z}e^{-u} \,du
+\]</span> which remember is Guass’s <span class="math inline">\(\Pi\)</span> extension, and the common gamma is shifted to the right one unit.<br>
+Hence, it’s formula is, finally finally we get here, <span class="math display">\[
+\Gamma (z) = \int_{0}^{\infty} u^{z - 1}e^{-u} \,du
+\]</span></p>
+<p>If only this was that easy, unfortunately pushing that limit into the integral to hit both the bounds and the integrand is not generally possible.<br>
+Here we need Lebesgue’s Dominated Convergence Theorem. Yup, proof wise this is basically the hard part. And I won’t be proving the DCT here.<br>
+Just go to page 27 of papa Rudin.<br>
+Boldly assuming the DCT holds, on faith, there are two conditions our function needs to satisfy for us to rigorously pull in that limit exactly the way we want to.</p>
+<p>First, let’s define <span class="math inline">\(f_{N}\)</span> to be <span class="math display">\[\begin{align*}
+f_{N} (u) =
+\begin{cases}
+\frac{N}{N + 1}u^{z} \left(1 - \frac{u}{N + 1} \right)^{N - 1}\ &amp;\text{when}\ 0 \leq u \leq N + 1\\
+0                                                             \ &amp;\text{when}\ N + 1 \lt u
+\end{cases}
+\end{align*}\]</span></p>
+<p>Now the two conditions,<br>
+A.<span class="math display">\[\forall R &gt; 0, \lim\limits_{N \to \infty} \int_{0}^{R} f_{N} (u) \,du = \int_{0}^{R} \lim\limits_{N \to \infty} f_{N} \,du\]</span> B.<span class="math display">\[\lim\limits_{R \to \infty} \sup\limits_{N: N + 1 \geq R} \int_{R}^{N + 1} | f_{N} (u) | \,du = 0\]</span></p>
+<p>Now, fortunately for us there is a dominating function. Let’s find it and finish this thing! Okay first a basic inequality. <span class="math display">\[
+1 - x \leq e^{-x}
+\]</span><br>
+substitute <span class="math inline">\(\frac{u}{N + 1}\)</span> for <span class="math inline">\(x\)</span> and get <span class="math display">\[
+1 - \frac{u}{N + 1} \leq e^{-\frac{u}{N + 1}}
+\]</span><br>
+exponentiate both sides by <span class="math inline">\(N - 1\)</span> to get <span class="math display">\[
+\left(1 - \frac{u}{N + 1} \right)^{N - 1} \leq e^{-u\frac{N - 1}{N + 1}}
+\]</span><br>
+Now remember that <span class="math display">\[
+u^{z} \leq u^{\Re(z)}
+\]</span><br>
+Where <span class="math inline">\(\Re(z)\)</span> is the real part of <span class="math inline">\(z\)</span>. This is because <span class="math display">\[
+u^{z} = e^{z \ln (u)} = e^{(\Re(z) + \Im(z)i)\ln(u)} = e^{\ln(u)\Re(z) + \ln(u)\Im(z)i} = e^{\ln(u)\Re(z)}e^{\ln(u)\Im(z)i}
+\]</span><br>
+We know that <span class="math inline">\(|e^{\ln(u)\Im(z)i}| = 1\)</span> Hence, <span class="math display">\[
+u^{z} \leq u^{\Re(z)}
+\]</span><br>
+Therefore if we put this to our inequality we see that <span class="math display">\[
+u^{z}\left(1 - \frac{u}{N + 1} \right)^{N - 1} \leq u^{\Re(z)}e^{-u\frac{N - 1}{N + 1}}
+\]</span><br>
+setting <span class="math inline">\(N \geq 2\)</span>, and since the fraction <span class="math inline">\(\frac{N}{N + 1}\)</span> is always smaller than 1 we can see that <span class="math display">\[
+f_{N} (u) \lt u^{z}\left(1 - \frac{u}{N + 1} \right)^{N - 1} \leq u^{\Re(z)}e^{-u/3}
+\]</span><br>
+So, if we set <span class="math inline">\(g = u^{\Re(z)}e^{-u/3}\)</span> then <span class="math inline">\(g\)</span> is a dominating function for <span class="math inline">\(f\)</span>! By the DCT condition A holds, and leaving the proof for condition B as an exercise to the reader, we can say that the gamma function has been derived! <span class="math display">\[\begin{align*}
+&amp;\Pi (z) = \int_{0}^{\infty} u^{z}e^{-u} \,du\\
+&amp;\text{and}\\
+&amp;\Gamma (z) = \int_{0}^{\infty} u^{z - 1}e^{-u} \,du
+\end{align*}\]</span> Quod Erat Demonstrandum.</p>
 
 
 </section>
