@@ -46,5 +46,11 @@
   },
   "posts/proof/index.qmd": {
     "index.html": "f8c46695"
+  },
+  "posts/collatz-music/index.qmd": {
+    "index.html": "eb90935d"
+  },
+  "posts/collatz_music/music.qmd": {
+    "music.html": "c19cb73a"
   }
 }

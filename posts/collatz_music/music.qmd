@@ -1,0 +1,7 @@
+---
+title: "the Collatz Conjecture but Musical"
+author: "Hyun Joon"
+date: "2026-12-11"
+categories: ["music?"]
+format: html
+---

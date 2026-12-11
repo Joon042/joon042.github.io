@@ -10,7 +10,25 @@
 <atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Thu, 03 Dec 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 15:00:00 GMT</lastBuildDate>
+<item>
+  <title>the Collatz Conjecture but Musical</title>
+  <dc:creator>Hyun Joon</dc:creator>
+  <link>https://your-website-url.example.com/posts/collatz_music/music.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+
+
+ ]]></description>
+  <category>music?</category>
+  <guid>https://your-website-url.example.com/posts/collatz_music/music.html</guid>
+  <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Chariklo</title>
   <dc:creator>Hyun Joon</dc:creator>
