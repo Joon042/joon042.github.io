@@ -6,15 +6,15 @@
       version="2.0">
 <channel>
 <title>Joon&#39;s Blog</title>
-<link>https://your-website-url.example.com/</link>
-<atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
+<link>https://joon042.github.io/</link>
+<atom:link href="https://joon042.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.11.9</generator>
 <lastBuildDate>Thu, 10 Dec 2026 15:00:00 GMT</lastBuildDate>
 <item>
-  <title>the Collatz Conjecture but Musical</title>
+  <title>The Collatz Conjecture but Musical</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/collatz_music/music.html</link>
+  <link>https://joon042.github.io/posts/collatz_music/music.html</link>
   <description><![CDATA[ 
 
 
@@ -26,13 +26,13 @@
 
  ]]></description>
   <category>music?</category>
-  <guid>https://your-website-url.example.com/posts/collatz_music/music.html</guid>
+  <guid>https://joon042.github.io/posts/collatz_music/music.html</guid>
   <pubDate>Thu, 10 Dec 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Chariklo</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/char_five/five.html</link>
+  <link>https://joon042.github.io/posts/char_five/five.html</link>
   <description><![CDATA[ 
 
 
@@ -48,13 +48,13 @@
 
  ]]></description>
   <category>chariklo</category>
-  <guid>https://your-website-url.example.com/posts/char_five/five.html</guid>
+  <guid>https://joon042.github.io/posts/char_five/five.html</guid>
   <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Chariklo</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/char_four/four.html</link>
+  <link>https://joon042.github.io/posts/char_four/four.html</link>
   <description><![CDATA[ 
 
 
@@ -66,7 +66,7 @@
 <p>This page is about some basic geometry of the situation. The relevant geometry is that of a circle and two ellipses sharing its center and foci, technically one focus for each ellipse. Unfortunately, since we have physics to get to, the geometry will be played fast and loose. The picture below will show us all there is to know.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/char_four/picture4-1.png" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/char_four/picture4-1.png" class="img-fluid figure-img"></p>
 <figcaption>a graphical picture of the orbits drawn in desmos</figcaption>
 </figure>
 </div>
@@ -78,13 +78,13 @@ This is everything we need to know. From this we can deduce, or just handwave aw
 
  ]]></description>
   <category>chariklo</category>
-  <guid>https://your-website-url.example.com/posts/char_four/four.html</guid>
+  <guid>https://joon042.github.io/posts/char_four/four.html</guid>
   <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Chariklo</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/char_three/three.html</link>
+  <link>https://joon042.github.io/posts/char_three/three.html</link>
   <description><![CDATA[ 
 
 
@@ -99,7 +99,7 @@ by conservation of energy and momentum respectively. Where <img src="https://lat
 Solving this system of equations we see that <img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Balign*%7D%0Ar_%7Bmax%7D%20&amp;=%20%5Cfrac%7BR%5E%7B2%7D%20v_%7B0%7D%5E%7B2%7D%7D%7B-2GM%20+%20R%20v_%7B0%7D%5E%7B2%7D%7D%5C%5C%0Av%20&amp;=%20%5Cfrac%7B2GM%20-%20R%20v_%7B0%7D%5E%7B2%7D%7D%7BR%20v_%7B0%7D%7D%0A%5Cend%7Balign*%7D"></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/char_three/picture3-1.png" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/char_three/picture3-1.png" class="img-fluid figure-img"></p>
 <figcaption>solving it in mathematica</figcaption>
 </figure>
 </div>
@@ -109,13 +109,13 @@ Solving this system of equations we see that <img src="https://latex.codecogs.co
 
  ]]></description>
   <category>chariklo</category>
-  <guid>https://your-website-url.example.com/posts/char_three/three.html</guid>
+  <guid>https://joon042.github.io/posts/char_three/three.html</guid>
   <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Chariklo</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/char_two/two.html</link>
+  <link>https://joon042.github.io/posts/char_two/two.html</link>
   <description><![CDATA[ 
 
 
@@ -130,14 +130,14 @@ It is in space, so there is no air resistance by default.<br>
 The hypothesis is that the rings of Chariklo are made from debris, ejected from its rotation, colliding with each other. Because of the above assumptions it is easy to see that energy and momentum is conserved during collision unless it is inelastic.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/char_two/picture2-1.png" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/char_two/picture2-1.png" class="img-fluid figure-img"></p>
 <figcaption>Trajectory mapped in Desmos</figcaption>
 </figure>
 </div>
 <p>The orbit of an ejected particle follows an ellipse, once it collides with another such particle it would fall into a circular one.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/char_two/picture2-2.png" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/char_two/picture2-2.png" class="img-fluid figure-img"></p>
 <figcaption>w/ particles in mathematica</figcaption>
 </figure>
 </div>
@@ -148,13 +148,13 @@ The hypothesis is that the rings of Chariklo are made from debris, ejected from 
 
  ]]></description>
   <category>chariklo</category>
-  <guid>https://your-website-url.example.com/posts/char_two/two.html</guid>
+  <guid>https://joon042.github.io/posts/char_two/two.html</guid>
   <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Chariklo</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/chariklo_first/first.html</link>
+  <link>https://joon042.github.io/posts/chariklo_first/first.html</link>
   <description><![CDATA[ 
 
 
@@ -166,13 +166,13 @@ The hypothesis is that the rings of Chariklo are made from debris, ejected from 
 <p>Chariklo, discoverd in 2013, is an asteroid that has a ring, actually two rings. The existence of its rings is very curious as on an intuitive level it’d usually be from planets of great mass that one would expect to find a ring system. So, a rudimentary investigation into how an asteroid might have gotten a ring will be the subject of the next few posts.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/chariklo_first/10199_Chariklo_Hubble.jpg" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/chariklo_first/10199_Chariklo_Hubble.jpg" class="img-fluid figure-img"></p>
 <figcaption>Image of Chariklo taken by the Hubble telescope</figcaption>
 </figure>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/chariklo_first/10199_Chariklo_il.png" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/chariklo_first/10199_Chariklo_il.png" class="img-fluid figure-img"></p>
 <figcaption>Illustration of Chariklo on NASA</figcaption>
 </figure>
 </div>
@@ -184,13 +184,13 @@ The next few pages will be dedicated to some inquiry into this hypothesis.</p>
 
  ]]></description>
   <category>chariklo</category>
-  <guid>https://your-website-url.example.com/posts/chariklo_first/first.html</guid>
+  <guid>https://joon042.github.io/posts/chariklo_first/first.html</guid>
   <pubDate>Sat, 07 Nov 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
   <title>The Sum of a Magic Square of Squares Can’t Be an Even-Power</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/proof/</link>
+  <link>https://joon042.github.io/posts/proof/</link>
   <description><![CDATA[ 
 
 
@@ -275,13 +275,13 @@ Though, I haven’t, yet, been successful in finding them.</p>
 
  ]]></description>
   <category>magic squares</category>
-  <guid>https://your-website-url.example.com/posts/proof/</guid>
+  <guid>https://joon042.github.io/posts/proof/</guid>
   <pubDate>Sat, 09 May 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Rudimentary Code for Searching Magic Square of Squares</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/code/</link>
+  <link>https://joon042.github.io/posts/code/</link>
   <description><![CDATA[ 
 
 
@@ -3458,19 +3458,19 @@ font-style: inherit;">(pie chart skipped — pass --plot to generate one)"</span
 <h1>Results</h1>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/code/pie_chart_dmax1000.png" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/code/pie_chart_dmax1000.png" class="img-fluid figure-img"></p>
 <figcaption>Here are the results when d = 1000 in a pie chart.</figcaption>
 </figure>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/code/pie_chart_dmax10000.png" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/code/pie_chart_dmax10000.png" class="img-fluid figure-img"></p>
 <figcaption>Here are the results when d = 10,000 in a pie chart.</figcaption>
 </figure>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/code/bar_dmax=10,000.png" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/code/bar_dmax=10,000.png" class="img-fluid figure-img"></p>
 <figcaption>d = 10,000 in a bar graph.</figcaption>
 </figure>
 </div>
@@ -3480,13 +3480,13 @@ font-style: inherit;">(pie chart skipped — pass --plot to generate one)"</span
 
  ]]></description>
   <category>magic squares</category>
-  <guid>https://your-website-url.example.com/posts/code/</guid>
+  <guid>https://joon042.github.io/posts/code/</guid>
   <pubDate>Sat, 09 May 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
   <title>An Introduction to Magic Squares</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/intro/</link>
+  <link>https://joon042.github.io/posts/intro/</link>
   <description><![CDATA[ 
 
 
@@ -3499,7 +3499,7 @@ font-style: inherit;">(pie chart skipped — pass --plot to generate one)"</span
 Here are a few examples,</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="https://your-website-url.example.com/posts/intro/magic_square1.png" class="img-fluid figure-img"></p>
+<p><img src="https://joon042.github.io/posts/intro/magic_square1.png" class="img-fluid figure-img"></p>
 <figcaption>the famous one</figcaption>
 </figure>
 </div>
@@ -3525,14 +3525,14 @@ So, a magic square can be written as a matrix of natural numbers. <img src="http
 
  ]]></description>
   <category>magic squares</category>
-  <guid>https://your-website-url.example.com/posts/intro/</guid>
+  <guid>https://joon042.github.io/posts/intro/</guid>
   <pubDate>Fri, 08 May 2026 15:00:00 GMT</pubDate>
-  <media:content url="https://your-website-url.example.com/posts/intro/magic_square1.png" medium="image" type="image/png" height="112" width="144"/>
+  <media:content url="https://joon042.github.io/posts/intro/magic_square1.png" medium="image" type="image/png" height="112" width="144"/>
 </item>
 <item>
   <title>First Quarto Document and Post</title>
   <dc:creator>Hyun Joon</dc:creator>
-  <link>https://your-website-url.example.com/posts/view/</link>
+  <link>https://joon042.github.io/posts/view/</link>
   <description><![CDATA[ 
 
 
@@ -3646,7 +3646,7 @@ So, if we set <img src="https://latex.codecogs.com/png.latex?g%20=%20u%5E%7B%5CR
 </section>
 
  ]]></description>
-  <guid>https://your-website-url.example.com/posts/view/</guid>
+  <guid>https://joon042.github.io/posts/view/</guid>
   <pubDate>Fri, 01 May 2026 15:00:00 GMT</pubDate>
 </item>
 </channel>

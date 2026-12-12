@@ -1,51 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://your-website-url.example.com/about.html</loc>
+    <loc>https://joon042.github.io/about.html</loc>
     <lastmod>2026-11-08T08:49:14.006Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/char_two/two.html</loc>
+    <loc>https://joon042.github.io/posts/char_two/two.html</loc>
     <lastmod>2026-11-27T09:07:29.500Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/char_three/three.html</loc>
+    <loc>https://joon042.github.io/posts/char_three/three.html</loc>
     <lastmod>2026-12-01T08:31:12.681Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/code/index.html</loc>
+    <loc>https://joon042.github.io/posts/code/index.html</loc>
     <lastmod>2026-11-08T08:49:14.015Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/chariklo_first/first.html</loc>
+    <loc>https://joon042.github.io/posts/chariklo_first/first.html</loc>
     <lastmod>2026-11-20T08:31:34.815Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/intro/index.html</loc>
+    <loc>https://joon042.github.io/posts/intro/index.html</loc>
     <lastmod>2026-11-08T08:49:14.016Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/proof/index.html</loc>
+    <loc>https://joon042.github.io/posts/proof/index.html</loc>
     <lastmod>2026-12-04T10:20:48.779Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/char_four/four.html</loc>
+    <loc>https://joon042.github.io/posts/char_four/four.html</loc>
     <lastmod>2026-12-04T09:49:16.558Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/char_five/five.html</loc>
-    <lastmod>2026-12-11T10:24:27.499Z</lastmod>
+    <loc>https://joon042.github.io/posts/char_five/five.html</loc>
+    <lastmod>2026-12-12T05:02:16.162Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/collatz_music/music.html</loc>
-    <lastmod>2026-12-11T10:34:23.453Z</lastmod>
+    <loc>https://joon042.github.io/posts/collatz_music/music.html</loc>
+    <lastmod>2026-12-12T06:33:22.650Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/view/index.html</loc>
-    <lastmod>2026-12-09T22:37:00.882Z</lastmod>
+    <loc>https://joon042.github.io/posts/view/index.html</loc>
+    <lastmod>2026-12-12T07:25:43.626Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/index.html</loc>
+    <loc>https://joon042.github.io/index.html</loc>
     <lastmod>2026-11-08T08:49:14.015Z</lastmod>
   </url>
 </urlset>
