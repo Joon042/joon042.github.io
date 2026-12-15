@@ -26,7 +26,8 @@
 <p>First, I had to make that reference; it was irresistible.<br>
 Second, starting from “The Gamma Function101, maybe?” Here are a series of posts in regards to the Riemann hypothesis, and as you have guess from the title this one is an introduction for the Riemann hypothesis.</p>
 <p>The Riemann hypothesis originates from a paper by Bernhard Riemann in 1859.<br>
-Fortunately for us the Clay Mathematics Institute, which has put a million dollar bounty on the hypothesis, provides us with a translated version of the manuscript: <a href="https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf">here</a></p>
+Fortunately for us the Clay Mathematics Institute, which has put a million dollar bounty on the hypothesis, provides us with a translated version of the manuscript: <a href="https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf">here(eng)</a>.<br>
+For the general page about this manuscript on the CMI webstie, look <a href="https://www.claymath.org/collections/riemanns-1859-manuscript/">here</a></p>
 <p>Now, because it is so old, there are quirks of the paper. One is that instead of writing <img src="https://latex.codecogs.com/png.latex?t%5E%7B2%7D"> Riemann writes <img src="https://latex.codecogs.com/png.latex?tt">, and the translator and CMI seems to keep that notation out of authenticity or staying true to the original manuscript. So, whenever there is a doubled up variable in the manuscript I will just write <img src="https://latex.codecogs.com/png.latex?(%5Ctext%7Bthat%20variable%7D)%5E%7B2%7D">, for the sake of legibility.</p>
 
 

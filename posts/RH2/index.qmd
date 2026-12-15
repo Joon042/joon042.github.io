@@ -16,7 +16,9 @@ the Riemann hypothesis.
 The Riemann hypothesis originates from a paper by Bernhard Riemann in 1859.  
 Fortunately for us the Clay Mathematics Institute, which has put a million
 dollar bounty on the hypothesis, provides us with a translated version of the
-manuscript: [here](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf)
+manuscript: [here(eng)](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf).  
+For the general page about this manuscript on the CMI webstie, look [here](https://www.claymath.org/collections/riemanns-1859-manuscript/)
+
 
 Now, because it is so old, there are quirks of the paper. One is that instead of writing $t^{2}$ Riemann
 writes $tt$, and the translator and CMI seems to keep that notation out of
