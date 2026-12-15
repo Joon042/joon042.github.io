@@ -9,4 +9,4 @@ format: html
 
 # Physical Analysis
 Remember that momentum and energy are conserved, combined with the geometric
-symmetry we can analyze how the rings might have formed.
+symmetry we can analyze how the rings might have formed. 

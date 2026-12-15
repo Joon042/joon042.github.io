@@ -2,7 +2,9 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/RH2/index.html",
       "/posts/collatz_music/music.html",
+      "/posts/RH1/index.html",
       "/posts/char_five/five.html",
       "/posts/char_four/four.html",
       "/posts/char_three/three.html",

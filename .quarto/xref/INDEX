@@ -52,5 +52,17 @@
   },
   "posts/collatz_music/music.qmd": {
     "music.html": "c19cb73a"
+  },
+  "posts/RH/index.qmd": {
+    "index.html": "c57a8f82"
+  },
+  "posts/RH1/index.qmd": {
+    "index.html": "9903ef12"
+  },
+  "posts/RH2/index.qmd": {
+    "index.html": "e3c6c45e"
+  },
+  "posts/collatz-music-stylo/index.qmd": {
+    "index.html": "a159522c"
   }
 }

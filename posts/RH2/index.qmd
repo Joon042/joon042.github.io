@@ -1,0 +1,25 @@
+---
+title: "You must be joking Mr. Riemann, Intro"
+author: "Hyun Joon"
+date: "2026-12-15"
+categories: ["Riemann"]
+format: html
+---
+
+# Introduction
+
+First, I had to make that reference; it was irresistible.  
+Second, starting from "The Gamma Function101, maybe?" Here are a series of posts in regards to the Riemann
+hypothesis, and as you have guess from the title this one is an introduction for
+the Riemann hypothesis.
+ 
+The Riemann hypothesis originates from a paper by Bernhard Riemann in 1859.  
+Fortunately for us the Clay Mathematics Institute, which has put a million
+dollar bounty on the hypothesis, provides us with a translated version of the
+manuscript: [here](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf)
+
+Now, because it is so old, there are quirks of the paper. One is that instead of writing $t^{2}$ Riemann
+writes $tt$, and the translator and CMI seems to keep that notation out of
+authenticity or staying true to the original manuscript. So, whenever there is
+a doubled up variable in the manuscript I will just write $(\text{that variable})^{2}$, 
+for the sake of legibility.
