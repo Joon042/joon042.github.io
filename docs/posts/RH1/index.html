@@ -373,12 +373,10 @@ f_{N} (u) =
 <p>Now the two conditions,<br>
 A. <span class="math display">\[
 \forall R &gt; 0, \lim\limits_{N \to \infty} \int_{0}^{R} f_{N} (u) \,du = \int_{0}^{R} \lim\limits_{N \to \infty} f_{N} \,du
-\]</span></p>
-<ol start="2" type="A">
-<li><span class="math display">\[
+\]</span><br>
+B. <span class="math display">\[
 \lim\limits_{R \to \infty} \sup\limits_{N: N + 1 \geq R} \int_{R}^{N + 1} | f_{N} (u) | \,du = 0
-\]</span></li>
-</ol>
+\]</span></p>
 <p>Now, fortunately for us there is a dominating function. Let’s find it and finish this thing! Okay first a basic inequality. <span class="math display">\[
 1 - x \leq e^{-x}
 \]</span><br>
@@ -408,8 +406,24 @@ So, if we set <span class="math inline">\(g = u^{\Re(z)}e^{-u/3}\)</span> then <
 &amp;\text{and}\\
 &amp;\Gamma (z) = \int_{0}^{\infty} u^{z - 1}e^{-u} \,du
 \end{align*}\]</span> Quod Erat Demonstrandum.</p>
+<section id="natural" class="level2">
+<h2 class="anchored" data-anchor-id="natural">Natural?</h2>
+<p>I said that this was the most “natural” extension to the factorial. Why? That is because of a theorem by Bohr and Mollerup. Which states that <span class="math display">\[
+\Gamma (x) = \int_{0}^{\infty} t^{x - 1}e^{-t} \,dt
+\]</span> is the <em>only</em> positive function <span class="math inline">\(f\)</span> with domain <span class="math inline">\(\mathbb{R}^{+}\)</span> that has the following three properties. <span class="math display">\[\begin{align*}
+&amp;f(1) = 1,\\
+&amp;f(x + 1) = xf(x),\ \text{and}\\
+&amp;\log(f(x))\ \text{is convex}
+\end{align*}\]</span> Where <span class="math inline">\(\mathbb{R}^{+} = \{ x \in \mathbb{R} | x &gt; 0 \}\)</span> obviously.<br>
+The first two are the inductive foundation of the factorial, and the third is called logarithmic convexity.<br>
+It says that <span class="math inline">\(\log \circ f\)</span> is a convex function.<br>
+(p.s. as you might have already guessed, logarithmic convexity implies convexity)</p>
+<p>Think of logarithmic convexity as basically saying that we want to extend the factorial as smooothly and without wiggles as much as possible. That is in a sense we want the most straightforward interpolation of the factorial.</p>
+<p>Combinded with the inductive definition the theorem, by Bohr and Mollerup, says those three condition uniquely pin down the Gamma function. Hence, the claim that it is the most “natural” extension to the factorial.</p>
+<p>For the proof just go to page 193 of baby Rudin.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->

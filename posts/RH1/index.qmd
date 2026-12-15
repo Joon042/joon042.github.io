@@ -299,8 +299,7 @@ Now the two conditions,
 A.
 $$
 \forall R > 0, \lim\limits_{N \to \infty} \int_{0}^{R} f_{N} (u) \,du = \int_{0}^{R} \lim\limits_{N \to \infty} f_{N} \,du
-$$
-
+$$  
 B.
 $$
 \lim\limits_{R \to \infty} \sup\limits_{N: N + 1 \geq R} \int_{R}^{N + 1} | f_{N} (u) | \,du = 0
@@ -350,3 +349,31 @@ exercise to the reader, we can say that the gamma function has been derived!
 &\Gamma (z) = \int_{0}^{\infty} u^{z - 1}e^{-u} \,du
 \end{align*}
 Quod Erat Demonstrandum.
+
+## Natural?
+I said that this was the most "natural" extension to the factorial. Why?
+That is because of a theorem by Bohr and Mollerup. Which states that
+$$
+\Gamma (x) = \int_{0}^{\infty} t^{x - 1}e^{-t} \,dt
+$$
+is the *only* positive function $f$ with domain $\mathbb{R}^{+}$ that has the following three properties.
+\begin{align*}
+&f(1) = 1,\\
+&f(x + 1) = xf(x),\ \text{and}\\
+&\log(f(x))\ \text{is convex}
+\end{align*}
+Where $\mathbb{R}^{+} = \{ x \in \mathbb{R} | x > 0 \}$ obviously.  
+The first two are the inductive foundation of the factorial, and the third is called
+logarithmic convexity.  
+  It says that $\log \circ f$ is a convex function.  
+(p.s. as you might have already guessed, logarithmic convexity implies convexity)
+
+Think of logarithmic convexity as basically saying that we want to extend the
+factorial as smooothly and without wiggles as much as possible. That is in a
+sense we want the most straightforward interpolation of the factorial.
+
+Combinded with the inductive definition the theorem, by Bohr and Mollerup, says
+those three condition uniquely pin down the Gamma function. Hence, the claim that it
+is the most "natural" extension to the factorial.
+
+For the proof just go to page 193 of baby Rudin.

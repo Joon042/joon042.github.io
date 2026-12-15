@@ -308,10 +308,8 @@ And today, I won’t be proving the DCT, just read page 27 of papa Rudin.<br>
 Assuming the DCT, on faith, there are two conditions our function needs to satisfy for us to rigorously pull in that limit exactly the way we want to.</p>
 <p>First, let’s define <img src="https://latex.codecogs.com/png.latex?f_%7BN%7D"> to be <img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Balign*%7D%0Af_%7BN%7D%20(u)%20=%0A%5Cbegin%7Bcases%7D%0A%5Cfrac%7BN%7D%7BN%20+%201%7Du%5E%7Bz%7D%20%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%5C%20&amp;%5Ctext%7Bwhen%7D%5C%200%20%5Cleq%20u%20%5Cleq%20N%20+%201%5C%5C%0A0%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%5C%20&amp;%5Ctext%7Bwhen%7D%5C%20N%20+%201%20%5Clt%20u%0A%5Cend%7Bcases%7D%0A%5Cend%7Balign*%7D"></p>
 <p>Now the two conditions,<br>
-A. <img src="https://latex.codecogs.com/png.latex?%0A%5Cforall%20R%20%3E%200,%20%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20%5Cint_%7B0%7D%5E%7BR%7D%20f_%7BN%7D%20(u)%20%5C,du%20=%20%5Cint_%7B0%7D%5E%7BR%7D%20%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20f_%7BN%7D%20%5C,du%0A"></p>
-<ol start="2" type="A">
-<li><img src="https://latex.codecogs.com/png.latex?%0A%5Clim%5Climits_%7BR%20%5Cto%20%5Cinfty%7D%20%5Csup%5Climits_%7BN:%20N%20+%201%20%5Cgeq%20R%7D%20%5Cint_%7BR%7D%5E%7BN%20+%201%7D%20%7C%20f_%7BN%7D%20(u)%20%7C%20%5C,du%20=%200%0A"></li>
-</ol>
+A. <img src="https://latex.codecogs.com/png.latex?%0A%5Cforall%20R%20%3E%200,%20%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20%5Cint_%7B0%7D%5E%7BR%7D%20f_%7BN%7D%20(u)%20%5C,du%20=%20%5Cint_%7B0%7D%5E%7BR%7D%20%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20f_%7BN%7D%20%5C,du%0A"><br>
+B. <img src="https://latex.codecogs.com/png.latex?%0A%5Clim%5Climits_%7BR%20%5Cto%20%5Cinfty%7D%20%5Csup%5Climits_%7BN:%20N%20+%201%20%5Cgeq%20R%7D%20%5Cint_%7BR%7D%5E%7BN%20+%201%7D%20%7C%20f_%7BN%7D%20(u)%20%7C%20%5C,du%20=%200%0A"></p>
 <p>Now, fortunately for us there is a dominating function. Let’s find it and finish this thing! Okay first a basic inequality. <img src="https://latex.codecogs.com/png.latex?%0A1%20-%20x%20%5Cleq%20e%5E%7B-x%7D%0A"><br>
 substitute <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7Bu%7D%7BN%20+%201%7D"> for <img src="https://latex.codecogs.com/png.latex?x"> and get <img src="https://latex.codecogs.com/png.latex?%0A1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cleq%20e%5E%7B-%5Cfrac%7Bu%7D%7BN%20+%201%7D%7D%0A"><br>
 exponentiate both sides by <img src="https://latex.codecogs.com/png.latex?N%20-%201"> to get <img src="https://latex.codecogs.com/png.latex?%0A%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%20%5Cleq%20e%5E%7B-u%5Cfrac%7BN%20-%201%7D%7BN%20+%201%7D%7D%0A"><br>
@@ -321,8 +319,18 @@ We know that <img src="https://latex.codecogs.com/png.latex?%7Ce%5E%7B%5Cln(u)%5
 Therefore if we put this to our inequality we see that <img src="https://latex.codecogs.com/png.latex?%0Au%5E%7Bz%7D%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%20%5Cleq%20u%5E%7B%5CRe(z)%7De%5E%7B-u%5Cfrac%7BN%20-%201%7D%7BN%20+%201%7D%7D%0A"><br>
 setting <img src="https://latex.codecogs.com/png.latex?N%20%5Cgeq%202">, and since the fraction <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7BN%7D%7BN%20+%201%7D"> is always smaller than 1 we can see that <img src="https://latex.codecogs.com/png.latex?%0Af_%7BN%7D%20(u)%20%5Clt%20u%5E%7Bz%7D%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%20%5Cleq%20u%5E%7B%5CRe(z)%7De%5E%7B-u/3%7D%0A"><br>
 So, if we set <img src="https://latex.codecogs.com/png.latex?g%20=%20u%5E%7B%5CRe(z)%7De%5E%7B-u/3%7D"> then <img src="https://latex.codecogs.com/png.latex?g"> is a dominating function for <img src="https://latex.codecogs.com/png.latex?f">! By the DCT condition A holds, and leaving the proof for condition B as an exercise to the reader, we can say that the gamma function has been derived! <img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Balign*%7D%0A&amp;%5CPi%20(z)%20=%20%5Cint_%7B0%7D%5E%7B%5Cinfty%7D%20u%5E%7Bz%7De%5E%7B-u%7D%20%5C,du%5C%5C%0A&amp;%5Ctext%7Band%7D%5C%5C%0A&amp;%5CGamma%20(z)%20=%20%5Cint_%7B0%7D%5E%7B%5Cinfty%7D%20u%5E%7Bz%20-%201%7De%5E%7B-u%7D%20%5C,du%0A%5Cend%7Balign*%7D"> Quod Erat Demonstrandum.</p>
+<section id="natural" class="level2">
+<h2 class="anchored" data-anchor-id="natural">Natural?</h2>
+<p>I said that this was the most “natural” extension to the factorial. Why? That is because of a theorem by Bohr and Mollerup. Which states that <img src="https://latex.codecogs.com/png.latex?%0A%5CGamma%20(x)%20=%20%5Cint_%7B0%7D%5E%7B%5Cinfty%7D%20t%5E%7Bx%20-%201%7De%5E%7B-t%7D%20%5C,dt%0A"> is the <em>only</em> positive function <img src="https://latex.codecogs.com/png.latex?f"> with domain <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D%5E%7B+%7D"> that has the following three properties. <img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Balign*%7D%0A&amp;f(1)%20=%201,%5C%5C%0A&amp;f(x%20+%201)%20=%20xf(x),%5C%20%5Ctext%7Band%7D%5C%5C%0A&amp;%5Clog(f(x))%5C%20%5Ctext%7Bis%20convex%7D%0A%5Cend%7Balign*%7D"> Where <img src="https://latex.codecogs.com/png.latex?%5Cmathbb%7BR%7D%5E%7B+%7D%20=%20%5C%7B%20x%20%5Cin%20%5Cmathbb%7BR%7D%20%7C%20x%20%3E%200%20%5C%7D"> obviously.<br>
+The first two are the inductive foundation of the factorial, and the third is called logarithmic convexity.<br>
+It says that <img src="https://latex.codecogs.com/png.latex?%5Clog%20%5Ccirc%20f"> is a convex function.<br>
+(p.s. as you might have already guessed, logarithmic convexity implies convexity)</p>
+<p>Think of logarithmic convexity as basically saying that we want to extend the factorial as smooothly and without wiggles as much as possible. That is in a sense we want the most straightforward interpolation of the factorial.</p>
+<p>Combinded with the inductive definition the theorem, by Bohr and Mollerup, says those three condition uniquely pin down the Gamma function. Hence, the claim that it is the most “natural” extension to the factorial.</p>
+<p>For the proof just go to page 193 of baby Rudin.</p>
 
 
+</section>
 </section>
 
  ]]></description>
