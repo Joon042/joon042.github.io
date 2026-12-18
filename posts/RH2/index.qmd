@@ -19,9 +19,42 @@ dollar bounty on the hypothesis, provides us with a translated version of the
 manuscript: [here(eng)](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf).  
 For the general page about this manuscript on the CMI webstie, look [here](https://www.claymath.org/collections/riemanns-1859-manuscript/)
 
-
 Now, because it is so old, there are quirks of the paper. One is that instead of writing $t^{2}$ Riemann
 writes $tt$, and the translator and CMI seems to keep that notation out of
 authenticity or staying true to the original manuscript. So, whenever there is
 a doubled up variable in the manuscript I will just write $(\text{that variable})^{2}$, 
-for the sake of legibility.
+for the sake of legibility.  
+Next, Riemann follows Gauss in using the $\Pi$ function as the extention to the
+factorial instead of the nowadays common $\Gamma$. The difference is that
+$\Gamma (n) = (n - 1)!$ for non-negative integers $n$ and $\Pi (n) = n!$.
+Where $n!$ is the usual factorial, so basically they're the same function
+except that one is the shifted version of the other.  
+With that in mind let's get right into the paper.
+
+# Riemann 1859
+
+This manuscript is remarkably short totalling in at about 9 pages, making it
+very dense and terse about its subject. So this post is here to introduce
+basically what Riemann was doing in his paper.  
+An exposition of what is written sotospeak.
+
+## page 1
+After giving his regards, Riemann immediately jumps to the point.  
+He starts with the famous Euler product formula below.
+$$
+\prod_{p} \frac{1}{1 - \frac{1}{p^{s}}}\ =\ \sum_{s = 1}^{\infty} \frac{1}{n^{s}}
+$$  
+Then states that he shall denote the function of complex variable, which he
+uses the letter "s" for, that is represented by the expression above when they
+converge as $\zeta (s)$. This is why this function is called the "Riemann zeta
+function" because Riemann used the greek letter zeta, $\zeta$, to represent it in this
+paper. Then proceeds to note that both expressions converge only when the real
+part of $s$ is greater than 1.  
+Now before preceeding to the next page Riemann suddenly pulls a random integral
+equation below out of the blue.
+$$
+\int_{0}^{\infty} e^{-nx}x^{s - 1} \,dx = \frac{\Pi(s - 1)}{n^{s}}
+$$
+Before moving to page 2, I, unlike Riemann, would like to show one of the
+ways to get from one side of that equation to the other.
+

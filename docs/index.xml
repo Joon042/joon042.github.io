@@ -28,9 +28,23 @@ Second, starting from “The Gamma Function101, maybe?” Here are a series of p
 <p>The Riemann hypothesis originates from a paper by Bernhard Riemann in 1859.<br>
 Fortunately for us the Clay Mathematics Institute, which has put a million dollar bounty on the hypothesis, provides us with a translated version of the manuscript: <a href="https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf">here(eng)</a>.<br>
 For the general page about this manuscript on the CMI webstie, look <a href="https://www.claymath.org/collections/riemanns-1859-manuscript/">here</a></p>
-<p>Now, because it is so old, there are quirks of the paper. One is that instead of writing <img src="https://latex.codecogs.com/png.latex?t%5E%7B2%7D"> Riemann writes <img src="https://latex.codecogs.com/png.latex?tt">, and the translator and CMI seems to keep that notation out of authenticity or staying true to the original manuscript. So, whenever there is a doubled up variable in the manuscript I will just write <img src="https://latex.codecogs.com/png.latex?(%5Ctext%7Bthat%20variable%7D)%5E%7B2%7D">, for the sake of legibility.</p>
+<p>Now, because it is so old, there are quirks of the paper. One is that instead of writing <img src="https://latex.codecogs.com/png.latex?t%5E%7B2%7D"> Riemann writes <img src="https://latex.codecogs.com/png.latex?tt">, and the translator and CMI seems to keep that notation out of authenticity or staying true to the original manuscript. So, whenever there is a doubled up variable in the manuscript I will just write <img src="https://latex.codecogs.com/png.latex?(%5Ctext%7Bthat%20variable%7D)%5E%7B2%7D">, for the sake of legibility.<br>
+Next, Riemann follows Gauss in using the <img src="https://latex.codecogs.com/png.latex?%5CPi"> function as the extention to the factorial instead of the nowadays common <img src="https://latex.codecogs.com/png.latex?%5CGamma">. The difference is that <img src="https://latex.codecogs.com/png.latex?%5CGamma%20(n)%20=%20(n%20-%201)!"> for non-negative integers <img src="https://latex.codecogs.com/png.latex?n"> and <img src="https://latex.codecogs.com/png.latex?%5CPi%20(n)%20=%20n!">. Where <img src="https://latex.codecogs.com/png.latex?n!"> is the usual factorial, so basically they’re the same function except that one is the shifted version of the other.<br>
+With that in mind let’s get right into the paper.</p>
+</section>
+<section id="riemann-1859" class="level1">
+<h1>Riemann 1859</h1>
+<p>This manuscript is remarkably short totalling in at about 9 pages, making it very dense and terse about its subject. So this post is here to introduce basically what Riemann was doing in his paper.<br>
+An exposition of what is written sotospeak.</p>
+<section id="page-1" class="level2">
+<h2 class="anchored" data-anchor-id="page-1">page 1</h2>
+<p>After giving his regards, Riemann immediately jumps to the point.<br>
+He starts with the famous Euler product formula below. <img src="https://latex.codecogs.com/png.latex?%0A%5Cprod_%7Bp%7D%20%5Cfrac%7B1%7D%7B1%20-%20%5Cfrac%7B1%7D%7Bp%5E%7Bs%7D%7D%7D%5C%20=%5C%20%5Csum_%7Bs%20=%201%7D%5E%7B%5Cinfty%7D%20%5Cfrac%7B1%7D%7Bn%5E%7Bs%7D%7D%0A"><br>
+Then states that he shall denote the function of complex variable, which he uses the letter “s” for, that is represented by the expression above when they converge as <img src="https://latex.codecogs.com/png.latex?%5Czeta%20(s)">. This is why this function is called the “Riemann zeta function” because Riemann used the greek letter zeta, <img src="https://latex.codecogs.com/png.latex?%5Czeta">, to represent it in this paper. Then proceeds to note that both expressions converge only when the real part of <img src="https://latex.codecogs.com/png.latex?s"> is greater than 1.<br>
+Now before preceeding to the next page Riemann suddenly pulls a random integral equation below out of the blue. <img src="https://latex.codecogs.com/png.latex?%0A%5Cint_%7B0%7D%5E%7B%5Cinfty%7D%20e%5E%7B-nx%7Dx%5E%7Bs%20-%201%7D%20%5C,dx%20=%20%5Cfrac%7B%5CPi(s%20-%201)%7D%7Bn%5E%7Bs%7D%7D%0A"> Before moving to page 2, I, unlike Riemann, would like to show one of the ways to get from one side of that equation to the other.</p>
 
 
+</section>
 </section>
 
  ]]></description>
@@ -350,7 +364,13 @@ It says that <img src="https://latex.codecogs.com/png.latex?%5Clog%20%5Ccirc%20f
 
 <section id="physical-analysis" class="level1">
 <h1>Physical Analysis</h1>
-<p>Remember that momentum and energy are conserved, combined with the geometric symmetry we can analyze how the rings might have formed.</p>
+Remember that momentum and energy are conserved, combined with the geometric symmetry we can analyze how the rings might have formed.<br>
+Momentum conservation: <img src="https://latex.codecogs.com/png.latex?%0Am_%7B1%7Dv_%7B1i%7D%20+%20m_%7B2%7Dv_%7B2i%7D%20=%20m_%7B1%7Dv_%7B1f%7D%20+%20m_%7B2%7Dv_%7B2f%7D%0A"> in which <img src="https://latex.codecogs.com/png.latex?v_%7B%5Ctext%7Bsomething%7D%7D"> is a vector that equation above can be turned into a system of two equations below.<br>
+
+<img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Bcases%7D%0Am_%7B1%7Dx_%7B1i%7D%20+%20m_%7B2%7Dx_%7B2i%7D%20=%20m_%7B1%7Dx_%7B1f%7D%20+%20m_%7B2%7Dx_%7B2f%7D%5C%5C%0Am_%7B1%7Dy_%7B1i%7D%20+%20m_%7B2%7Dy_%7B2i%7D%20=%20m_%7B1%7Dy_%7B1f%7D%20+%20m_%7B2%7Dy_%7B2f%7D%0A%5Cend%7Bcases%7D">
+<p>We can see that that system is underdetermined as we are trying to determine 4 variables with 2 equations. But, we also want one particle to go into a circular orbit, or at the very least check if it is possible or not. Thus, we can just set 2 of the variables to be circular and solve for the other two.<br>
+To that end let us set <img src="https://latex.codecogs.com/png.latex?x_%7B1f%7D"> and <img src="https://latex.codecogs.com/png.latex?y_%7B1f%7D"> be those pre-determined variables.</p>
+<p>For conservation of energy we get the one equation below <img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bm_%7B1%7D%7D%7B2%7D%20%5Cleft(x_%7B1i%7D%5E%7B2%7D%20+%20y_%7B1i%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%20+%5C%20%5Cfrac%7Bm_%7B2%7D%7D%7B2%7D%20%5Cleft(x_%7B2i%7D%5E%7B2%7D%20+%20y_%7B2i%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%0A=%5C%20%5Cfrac%7Bm_%7B1%7D%7D%7B2%7D%20%5Cleft(x_%7B1f%7D%5E%7B2%7D%20+%20y_%7B1f%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%20+%5C%20%5Cfrac%7Bm_%7B2%7D%7D%7B2%7D%20%5Cleft(x_%7B2f%7D%5E%7B2%7D%20+%20y_%7B2f%7D%5E%7B%7B2%7D%7D%20%5Cright)%0A"></p>
 
 
 </section>
