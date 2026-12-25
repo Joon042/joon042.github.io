@@ -2,7 +2,7 @@
 title: "First Quarto Document and Post"
 author: "Hyun Joon"
 date: "2026-05-02"
-categories: []
+categories: ["no category"]
 format: html
 ---
 

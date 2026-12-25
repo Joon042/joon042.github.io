@@ -267,7 +267,7 @@ Then do a u-substitution where $u = (N + 1)x$ and simplify
 \end{align*}
 
 At this point we might as well be done.  
-Intuitively, that limit and integral should literally be the famous gamma/pi integral formula
+Intuitively, that limit and integral should literally be the famous integral formula
 $$
 \int_{0}^{\infty} u^{z}e^{-u} \,du
 $$
@@ -318,7 +318,7 @@ exponentiate both sides by $N - 1$ to get
 $$
 \left(1 - \frac{u}{N + 1} \right)^{N - 1} \leq e^{-u\frac{N - 1}{N + 1}}
 $$  
-Now remember that
+Now remember that for any given positive real number $u$,
 $$
 u^{z} \leq u^{\Re(z)}
 $$  

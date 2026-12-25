@@ -10,7 +10,29 @@
 <atom:link href="https://joon042.github.io/index.xml" rel="self" type="application/rss+xml"/>
 <description>A blog built with Quarto</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Mon, 14 Dec 2026 15:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:00:00 GMT</lastBuildDate>
+<item>
+  <title>Chariklo 6</title>
+  <dc:creator>Hyun Joon</dc:creator>
+  <link>https://joon042.github.io/posts/char_six/six.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<section id="concerns-on-energy" class="level1">
+<h1>Concerns on Energy</h1>
+<p>In previous posts we got some equations to model the collision of particles.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>chariklo</category>
+  <guid>https://joon042.github.io/posts/char_six/six.html</guid>
+  <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+</item>
 <item>
   <title>You must be joking Mr. Riemann, Intro</title>
   <dc:creator>Hyun Joon</dc:creator>
@@ -28,20 +50,41 @@ Second, starting from “The Gamma Function101, maybe?” Here are a series of p
 <p>The Riemann hypothesis originates from a paper by Bernhard Riemann in 1859.<br>
 Fortunately for us the Clay Mathematics Institute, which has put a million dollar bounty on the hypothesis, provides us with a translated version of the manuscript: <a href="https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf">here(eng)</a>.<br>
 For the general page about this manuscript on the CMI webstie, look <a href="https://www.claymath.org/collections/riemanns-1859-manuscript/">here</a></p>
-<p>Now, because it is so old, there are quirks of the paper. One is that instead of writing <img src="https://latex.codecogs.com/png.latex?t%5E%7B2%7D"> Riemann writes <img src="https://latex.codecogs.com/png.latex?tt">, and the translator and CMI seems to keep that notation out of authenticity or staying true to the original manuscript. So, whenever there is a doubled up variable in the manuscript I will just write <img src="https://latex.codecogs.com/png.latex?(%5Ctext%7Bthat%20variable%7D)%5E%7B2%7D">, for the sake of legibility.<br>
-Next, Riemann follows Gauss in using the <img src="https://latex.codecogs.com/png.latex?%5CPi"> function as the extention to the factorial instead of the nowadays common <img src="https://latex.codecogs.com/png.latex?%5CGamma">. The difference is that <img src="https://latex.codecogs.com/png.latex?%5CGamma%20(n)%20=%20(n%20-%201)!"> for non-negative integers <img src="https://latex.codecogs.com/png.latex?n"> and <img src="https://latex.codecogs.com/png.latex?%5CPi%20(n)%20=%20n!">. Where <img src="https://latex.codecogs.com/png.latex?n!"> is the usual factorial, so basically they’re the same function except that one is the shifted version of the other.<br>
-With that in mind let’s get right into the paper.</p>
+<p>Now, because it is so old, there are quirks of the paper.<br>
+One is that instead of writing <img src="https://latex.codecogs.com/png.latex?t%5E%7B2%7D"> Riemann writes <img src="https://latex.codecogs.com/png.latex?tt">, and the translator and CMI seems to keep that notation out of authenticity or staying true to the original manuscript. So, whenever there is a doubled up variable in the manuscript I will just write <img src="https://latex.codecogs.com/png.latex?(%5Ctext%7Bthat%20variable%7D)%5E%7B2%7D">, for the sake of legibility.<br>
+Second is that Riemann follows Gauss in using the <img src="https://latex.codecogs.com/png.latex?%5CPi"> function as the extention to the factorial instead of the nowadays common <img src="https://latex.codecogs.com/png.latex?%5CGamma">. The difference is that <img src="https://latex.codecogs.com/png.latex?%5CGamma%20(n)%20=%20(n%20-%201)!"> for non-negative integers <img src="https://latex.codecogs.com/png.latex?n"> and <img src="https://latex.codecogs.com/png.latex?%5CPi%20(n)%20=%20n!">. Where <img src="https://latex.codecogs.com/png.latex?n!"> is the usual factorial, so basically they’re the same function except that one is the shifted version of the other. With that in mind let’s get right into the paper.</p>
 </section>
 <section id="riemann-1859" class="level1">
 <h1>Riemann 1859</h1>
 <p>This manuscript is remarkably short totalling in at about 9 pages, making it very dense and terse about its subject. So this post is here to introduce basically what Riemann was doing in his paper.<br>
-An exposition of what is written sotospeak.</p>
+With an exposition of what is written sotospeak.</p>
 <section id="page-1" class="level2">
 <h2 class="anchored" data-anchor-id="page-1">page 1</h2>
 <p>After giving his regards, Riemann immediately jumps to the point.<br>
 He starts with the famous Euler product formula below. <img src="https://latex.codecogs.com/png.latex?%0A%5Cprod_%7Bp%7D%20%5Cfrac%7B1%7D%7B1%20-%20%5Cfrac%7B1%7D%7Bp%5E%7Bs%7D%7D%7D%5C%20=%5C%20%5Csum_%7Bs%20=%201%7D%5E%7B%5Cinfty%7D%20%5Cfrac%7B1%7D%7Bn%5E%7Bs%7D%7D%0A"><br>
 Then states that he shall denote the function of complex variable, which he uses the letter “s” for, that is represented by the expression above when they converge as <img src="https://latex.codecogs.com/png.latex?%5Czeta%20(s)">. This is why this function is called the “Riemann zeta function” because Riemann used the greek letter zeta, <img src="https://latex.codecogs.com/png.latex?%5Czeta">, to represent it in this paper. Then proceeds to note that both expressions converge only when the real part of <img src="https://latex.codecogs.com/png.latex?s"> is greater than 1.<br>
-Now before preceeding to the next page Riemann suddenly pulls a random integral equation below out of the blue. <img src="https://latex.codecogs.com/png.latex?%0A%5Cint_%7B0%7D%5E%7B%5Cinfty%7D%20e%5E%7B-nx%7Dx%5E%7Bs%20-%201%7D%20%5C,dx%20=%20%5Cfrac%7B%5CPi(s%20-%201)%7D%7Bn%5E%7Bs%7D%7D%0A"> Before moving to page 2, I, unlike Riemann, would like to show one of the ways to get from one side of that equation to the other.</p>
+Now before preceeding to the next page Riemann suddenly pulls a random integral equation below out of the blue. <img src="https://latex.codecogs.com/png.latex?%0A%5Cint_%7B0%7D%5E%7B%5Cinfty%7D%20e%5E%7B-nx%7Dx%5E%7Bs%20-%201%7D%20%5C,dx%20=%20%5Cfrac%7B%5CPi(s%20-%201)%7D%7Bn%5E%7Bs%7D%7D%0A"> Before moving to page 2, I, unlike Riemann, would like to give a more detailed explanation, or justification, of the results stated.</p>
+</section>
+<section id="page-3" class="level2">
+<h2 class="anchored" data-anchor-id="page-3">page 3</h2>
+</section>
+<section id="page-4" class="level2">
+<h2 class="anchored" data-anchor-id="page-4">page 4</h2>
+</section>
+<section id="page-5" class="level2">
+<h2 class="anchored" data-anchor-id="page-5">page 5</h2>
+</section>
+<section id="page-6" class="level2">
+<h2 class="anchored" data-anchor-id="page-6">page 6</h2>
+</section>
+<section id="page-7" class="level2">
+<h2 class="anchored" data-anchor-id="page-7">page 7</h2>
+</section>
+<section id="page-8" class="level2">
+<h2 class="anchored" data-anchor-id="page-8">page 8</h2>
+</section>
+<section id="page-9" class="level2">
+<h2 class="anchored" data-anchor-id="page-9">page 9</h2>
 
 
 </section>
@@ -314,7 +357,7 @@ Okay, so <img src="https://latex.codecogs.com/png.latex?%0A%5Cint_%7B0%7D%5E%7B1
 <p>suggestively rewrite the limit and substitute the integral <img src="https://latex.codecogs.com/png.latex?%0A%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20%5Cfrac%7B(N%20+%201)%5E%7Bz%7DN!%7D%7B(z%20+%201)(z%20+%202)(z%20+%203)%20%5Ccdots%20(z%20+%20N)%7D%20=%20%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20(N%20+%201)%5E%7Bz%7DN%20%5Cint_%7B0%7D%5E%7B1%7D%20x%5E%7Bz%7D(1%20-%20x)%5E%7BN%20-%201%7D%20%5C,dx%0A"></p>
 <p>Then do a u-substitution where <img src="https://latex.codecogs.com/png.latex?u%20=%20(N%20+%201)x"> and simplify <img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Balign*%7D%0A%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20(N%20+%201)%5E%7Bz%7DN%20%5Cint_%7B0%7D%5E%7B1%7D%20x%5E%7Bz%7D(1%20-%20x)%5E%7BN%20-%201%7D%20%5C,dx%0A&amp;=%20%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20(N%20+%201)%5E%7Bz%7DN%20%5Cint_%7B0%7D%5E%7BN%20+%201%7D%20%5Cleft(%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7Bz%7D%20%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%5Cfrac%7B1%7D%7BN%20+%201%7D%20%5C,du%5C%5C%0A&amp;=%20%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20(N%20+%201)%5E%7Bz%7DN%20%5Cint_%7B0%7D%5E%7BN%20+%201%7D%20u%5E%7Bz%7D%20%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%20%5Cleft(%5Cfrac%7B1%7D%7BN%20+%201%7D%20%5Cright)%5E%7Bz%20+%201%7D%20%5C,du%5C%5C%0A&amp;=%20%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20N(N%20+%201)%5E%7Bz%7D%20%5Cleft(%5Cfrac%7B1%7D%7BN%20+%201%7D%20%5Cright)%5E%7Bz%20+%201%7D%20%5Cint_%7B0%7D%5E%7BN%20+%201%7D%20u%5E%7Bz%7D%20%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%20%5C,du%5C%5C%0A&amp;=%20%5Clim%5Climits_%7BN%20%5Cto%20%5Cinfty%7D%20%5Cfrac%7BN%7D%7BN%20+%201%7D%20%5Cint_%7B0%7D%5E%7BN%20+%201%7D%20u%5E%7Bz%7D%20%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%20%5C,du%0A%5Cend%7Balign*%7D"></p>
 <p>At this point we might as well be done.<br>
-Intuitively, that limit and integral should literally be the famous gamma/pi integral formula <img src="https://latex.codecogs.com/png.latex?%0A%5Cint_%7B0%7D%5E%7B%5Cinfty%7D%20u%5E%7Bz%7De%5E%7B-u%7D%20%5C,du%0A"> which remember is Guass’s <img src="https://latex.codecogs.com/png.latex?%5CPi"> extension, and the common gamma is shifted to the right one unit.<br>
+Intuitively, that limit and integral should literally be the famous integral formula <img src="https://latex.codecogs.com/png.latex?%0A%5Cint_%7B0%7D%5E%7B%5Cinfty%7D%20u%5E%7Bz%7De%5E%7B-u%7D%20%5C,du%0A"> which remember is Guass’s <img src="https://latex.codecogs.com/png.latex?%5CPi"> extension, and the common gamma is shifted to the right one unit.<br>
 Hence, it’s formula is, finally finally we get here, <img src="https://latex.codecogs.com/png.latex?%0A%5CGamma%20(z)%20=%20%5Cint_%7B0%7D%5E%7B%5Cinfty%7D%20u%5E%7Bz%20-%201%7De%5E%7B-u%7D%20%5C,du%0A"></p>
 <p>If only this was that easy, unfortunately pushing that limit into the integral to hit both the bounds and the integrand is not generally possible.<br>
 Here we need Lebesgue’s Dominated Convergence Theorem. Yup, proof wise this is basically the hard part.<br>
@@ -327,7 +370,7 @@ B. <img src="https://latex.codecogs.com/png.latex?%0A%5Clim%5Climits_%7BR%20%5Ct
 <p>Now, fortunately for us there is a dominating function. Let’s find it and finish this thing! Okay first a basic inequality. <img src="https://latex.codecogs.com/png.latex?%0A1%20-%20x%20%5Cleq%20e%5E%7B-x%7D%0A"><br>
 substitute <img src="https://latex.codecogs.com/png.latex?%5Cfrac%7Bu%7D%7BN%20+%201%7D"> for <img src="https://latex.codecogs.com/png.latex?x"> and get <img src="https://latex.codecogs.com/png.latex?%0A1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cleq%20e%5E%7B-%5Cfrac%7Bu%7D%7BN%20+%201%7D%7D%0A"><br>
 exponentiate both sides by <img src="https://latex.codecogs.com/png.latex?N%20-%201"> to get <img src="https://latex.codecogs.com/png.latex?%0A%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%20%5Cleq%20e%5E%7B-u%5Cfrac%7BN%20-%201%7D%7BN%20+%201%7D%7D%0A"><br>
-Now remember that <img src="https://latex.codecogs.com/png.latex?%0Au%5E%7Bz%7D%20%5Cleq%20u%5E%7B%5CRe(z)%7D%0A"><br>
+Now remember that for any given positive real number <img src="https://latex.codecogs.com/png.latex?u">, <img src="https://latex.codecogs.com/png.latex?%0Au%5E%7Bz%7D%20%5Cleq%20u%5E%7B%5CRe(z)%7D%0A"><br>
 Where <img src="https://latex.codecogs.com/png.latex?%5CRe(z)"> is the real part and <img src="https://latex.codecogs.com/png.latex?%5CIm"> the imaginary part of <img src="https://latex.codecogs.com/png.latex?z">. This is because <img src="https://latex.codecogs.com/png.latex?%0Au%5E%7Bz%7D%20=%20e%5E%7Bz%20%5Cln%20(u)%7D%20=%20e%5E%7B(%5CRe(z)%20+%20%5CIm(z)i)%5Cln(u)%7D%20=%20e%5E%7B%5Cln(u)%5CRe(z)%20+%20%5Cln(u)%5CIm(z)i%7D%20=%20e%5E%7B%5Cln(u)%5CRe(z)%7De%5E%7B%5Cln(u)%5CIm(z)i%7D%0A"><br>
 We know that <img src="https://latex.codecogs.com/png.latex?%7Ce%5E%7B%5Cln(u)%5CIm(z)i%7D%7C%20=%201"> Hence, <img src="https://latex.codecogs.com/png.latex?%0Au%5E%7Bz%7D%20%5Cleq%20u%5E%7B%5CRe(z)%7D%0A"><br>
 Therefore if we put this to our inequality we see that <img src="https://latex.codecogs.com/png.latex?%0Au%5E%7Bz%7D%5Cleft(1%20-%20%5Cfrac%7Bu%7D%7BN%20+%201%7D%20%5Cright)%5E%7BN%20-%201%7D%20%5Cleq%20u%5E%7B%5CRe(z)%7De%5E%7B-u%5Cfrac%7BN%20-%201%7D%7BN%20+%201%7D%7D%0A"><br>
@@ -353,7 +396,7 @@ It says that <img src="https://latex.codecogs.com/png.latex?%5Clog%20%5Ccirc%20f
   <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Chariklo</title>
+  <title>Chariklo 5</title>
   <dc:creator>Hyun Joon</dc:creator>
   <link>https://joon042.github.io/posts/char_five/five.html</link>
   <description><![CDATA[ 
@@ -368,9 +411,35 @@ Remember that momentum and energy are conserved, combined with the geometric sym
 Momentum conservation: <img src="https://latex.codecogs.com/png.latex?%0Am_%7B1%7Dv_%7B1i%7D%20+%20m_%7B2%7Dv_%7B2i%7D%20=%20m_%7B1%7Dv_%7B1f%7D%20+%20m_%7B2%7Dv_%7B2f%7D%0A"> in which <img src="https://latex.codecogs.com/png.latex?v_%7B%5Ctext%7Bsomething%7D%7D"> is a vector that equation above can be turned into a system of two equations below.<br>
 
 <img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Bcases%7D%0Am_%7B1%7Dx_%7B1i%7D%20+%20m_%7B2%7Dx_%7B2i%7D%20=%20m_%7B1%7Dx_%7B1f%7D%20+%20m_%7B2%7Dx_%7B2f%7D%5C%5C%0Am_%7B1%7Dy_%7B1i%7D%20+%20m_%7B2%7Dy_%7B2i%7D%20=%20m_%7B1%7Dy_%7B1f%7D%20+%20m_%7B2%7Dy_%7B2f%7D%0A%5Cend%7Bcases%7D">
-<p>We can see that that system is underdetermined as we are trying to determine 4 variables with 2 equations. But, we also want one particle to go into a circular orbit, or at the very least check if it is possible or not. Thus, we can just set 2 of the variables to be circular and solve for the other two.<br>
-To that end let us set <img src="https://latex.codecogs.com/png.latex?x_%7B1f%7D"> and <img src="https://latex.codecogs.com/png.latex?y_%7B1f%7D"> be those pre-determined variables.</p>
+We can see that that system is underdetermined as we are trying to determine 4 variables with 2 equations. But, we also want one particle to go into a circular orbit, or at the very least check if it is possible or not. Thus, we can just set 2 of the variables to be circular and solve for the other two.<br>
+To that end let us set <img src="https://latex.codecogs.com/png.latex?x_%7B1f%7D"> and <img src="https://latex.codecogs.com/png.latex?y_%7B1f%7D"> be those pre-determined variables.<br>
+Moreover, because of symmetry we can see that <img src="https://latex.codecogs.com/png.latex?%7Cy_%7B1i%7D%7C%20=%20%7Cy_%7B2i%7D%7C"> and <img src="https://latex.codecogs.com/png.latex?y_%7B1i%7D%20=%20-y_%7B2i%7D">.<br>
+Solving this for the two unknowns we get
+<img src="https://latex.codecogs.com/png.latex?%5Cbegin%7Bcases%7D%0Ax_%7B2f%7D%20=%20%5Cfrac%7Bm_%7B1%7Dx_%7B1i%7D%20+%20m_%7B2%7Dx_%7B2i%7D%20-%20m_%7B1%7Dx_%7B1f%7D%7D%7Bm_%7B2%7D%7D%5C%5C%0Ay_%7B2f%7D%20=%20%5Cfrac%7Bm_%7B1%7Dy_%7B1i%7D%20+%20m_%7B2%7Dy_%7B2i%7D%20-%20m_%7B1%7Dy_%7B1f%7D%7D%7Bm_%7B2%7D%7D%0A%5Cend%7Bcases%7D">
 <p>For conservation of energy we get the one equation below <img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bm_%7B1%7D%7D%7B2%7D%20%5Cleft(x_%7B1i%7D%5E%7B2%7D%20+%20y_%7B1i%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%20+%5C%20%5Cfrac%7Bm_%7B2%7D%7D%7B2%7D%20%5Cleft(x_%7B2i%7D%5E%7B2%7D%20+%20y_%7B2i%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%0A=%5C%20%5Cfrac%7Bm_%7B1%7D%7D%7B2%7D%20%5Cleft(x_%7B1f%7D%5E%7B2%7D%20+%20y_%7B1f%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%20+%5C%20%5Cfrac%7Bm_%7B2%7D%7D%7B2%7D%20%5Cleft(x_%7B2f%7D%5E%7B2%7D%20+%20y_%7B2f%7D%5E%7B%7B2%7D%7D%20%5Cright)%0A"></p>
+<p>Let’s substitue <img src="https://latex.codecogs.com/png.latex?x_%7B2f%7D%5E%7B2%7D%20+%20y_%7B2f%7D%5E%7B%7B2%7D%7D"> for <img src="https://latex.codecogs.com/png.latex?r%5E%7B2%7D"> and get <img src="https://latex.codecogs.com/png.latex?%0A%5Cfrac%7Bm_%7B1%7D%7D%7B2%7D%20%5Cleft(x_%7B1i%7D%5E%7B2%7D%20+%20y_%7B1i%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%20+%5C%20%5Cfrac%7Bm_%7B2%7D%7D%7B2%7D%20%5Cleft(x_%7B2i%7D%5E%7B2%7D%20+%20y_%7B2i%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%0A=%5C%20%5Cfrac%7Bm_%7B1%7D%7D%7B2%7D%20%5Cleft(x_%7B1f%7D%5E%7B2%7D%20+%20y_%7B1f%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%20+%5C%20%5Cfrac%7Bm_%7B2%7D%7D%7B2%7D%20%5Cleft(%20r%5E%7B2%7D%20%5Cright)%0A"></p>
+<p>Solve for <img src="https://latex.codecogs.com/png.latex?r"> and we get <img src="https://latex.codecogs.com/png.latex?%0Ar%20=%20%5Csqrt%7B%5Cfrac%7Bm_%7B1%7D%20%5Cleft(x_%7B1i%7D%5E%7B2%7D%20+%20y_%7B1i%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%20+%5C%20m_%7B2%7D%20%5Cleft(x_%7B2i%7D%5E%7B2%7D%20+%20y_%7B2i%7D%5E%7B%7B2%7D%7D%20%5Cright)%5C%20-%5C%20m_%7B1f%7D%20%5Cleft(x_%7B1f%7D%5E%7B2%7D%20+%20y_%7B1f%7D%5E%7B%7B2%7D%7D%20%5Cright)%7D%7Bm_%7B2%7D%7D%7D%0A"></p>
+<p>Remember that we want one of them to go into a circular orbit then we can set <img src="https://latex.codecogs.com/png.latex?m_%7B1%7D"> be that particle setting <img src="https://latex.codecogs.com/png.latex?x_%7B1f%7D"> to be the orbital velocity and <img src="https://latex.codecogs.com/png.latex?y_%7B1f%7D"> to be zero and then solve for the two equations.</p>
+<p>In mathematica we can use its graphics command to see how the final state changes as we move <img src="https://latex.codecogs.com/png.latex?m1">.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://joon042.github.io/posts/char_five/picture5-1.png" class="img-fluid figure-img"></p>
+<figcaption>the code</figcaption>
+</figure>
+</div>
+<p>and if we execute the program we get pictures like below.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://joon042.github.io/posts/char_five/picture5-2.png" class="img-fluid figure-img"></p>
+<figcaption>rendered in mathematica</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://joon042.github.io/posts/char_five/picture5-3.png" class="img-fluid figure-img"></p>
+<figcaption>rendered in mathematica</figcaption>
+</figure>
+</div>
 
 
 </section>
@@ -381,7 +450,7 @@ To that end let us set <img src="https://latex.codecogs.com/png.latex?x_%7B1f%7D
   <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Chariklo</title>
+  <title>Chariklo 4</title>
   <dc:creator>Hyun Joon</dc:creator>
   <link>https://joon042.github.io/posts/char_four/four.html</link>
   <description><![CDATA[ 
@@ -411,7 +480,7 @@ This is everything we need to know. From this we can deduce, or just handwave aw
   <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Chariklo</title>
+  <title>Chariklo 3</title>
   <dc:creator>Hyun Joon</dc:creator>
   <link>https://joon042.github.io/posts/char_three/three.html</link>
   <description><![CDATA[ 
@@ -442,7 +511,7 @@ Solving this system of equations we see that <img src="https://latex.codecogs.co
   <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Chariklo</title>
+  <title>Chariklo 2</title>
   <dc:creator>Hyun Joon</dc:creator>
   <link>https://joon042.github.io/posts/char_two/two.html</link>
   <description><![CDATA[ 
@@ -481,7 +550,7 @@ The hypothesis is that the rings of Chariklo are made from debris, ejected from 
   <pubDate>Mon, 09 Nov 2026 15:00:00 GMT</pubDate>
 </item>
 <item>
-  <title>Chariklo</title>
+  <title>Chariklo 1</title>
   <dc:creator>Hyun Joon</dc:creator>
   <link>https://joon042.github.io/posts/chariklo_first/first.html</link>
   <description><![CDATA[ 
@@ -3894,6 +3963,7 @@ The famous Euler product formula. <img src="https://latex.codecogs.com/png.latex
 </section>
 
  ]]></description>
+  <category>no category</category>
   <guid>https://joon042.github.io/posts/view/</guid>
   <pubDate>Fri, 01 May 2026 15:00:00 GMT</pubDate>
 </item>

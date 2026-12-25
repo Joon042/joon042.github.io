@@ -9,7 +9,7 @@
 <meta name="author" content="Hyun Joon">
 <meta name="dcterms.date" content="2026-12-04">
 
-<title>Chariklo – Joon’s Blog</title>
+<title>Chariklo 5 – Joon’s Blog</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -147,7 +147,7 @@ window.Quarto = {
 <header id="title-block-header" class="quarto-title-block default page-columns page-full">
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
-      <h1 class="title">Chariklo</h1>
+      <h1 class="title">Chariklo 5</h1>
                                 <div class="quarto-categories">
                 <div class="quarto-category">chariklo</div>
               </div>
@@ -197,12 +197,46 @@ m_{1}v_{1i} + m_{2}v_{2i} = m_{1}v_{1f} + m_{2}v_{2f}
 m_{1}x_{1i} + m_{2}x_{2i} = m_{1}x_{1f} + m_{2}x_{2f}\\
 m_{1}y_{1i} + m_{2}y_{2i} = m_{1}y_{1f} + m_{2}y_{2f}
 \end{cases}\]</span>
-<p>We can see that that system is underdetermined as we are trying to determine 4 variables with 2 equations. But, we also want one particle to go into a circular orbit, or at the very least check if it is possible or not. Thus, we can just set 2 of the variables to be circular and solve for the other two.<br>
-To that end let us set <span class="math inline">\(x_{1f}\)</span> and <span class="math inline">\(y_{1f}\)</span> be those pre-determined variables.</p>
+We can see that that system is underdetermined as we are trying to determine 4 variables with 2 equations. But, we also want one particle to go into a circular orbit, or at the very least check if it is possible or not. Thus, we can just set 2 of the variables to be circular and solve for the other two.<br>
+To that end let us set <span class="math inline">\(x_{1f}\)</span> and <span class="math inline">\(y_{1f}\)</span> be those pre-determined variables.<br>
+Moreover, because of symmetry we can see that <span class="math inline">\(|y_{1i}| = |y_{2i}|\)</span> and <span class="math inline">\(y_{1i} = -y_{2i}\)</span>.<br>
+Solving this for the two unknowns we get
+<span class="math display">\[\begin{cases}
+x_{2f} = \frac{m_{1}x_{1i} + m_{2}x_{2i} - m_{1}x_{1f}}{m_{2}}\\
+y_{2f} = \frac{m_{1}y_{1i} + m_{2}y_{2i} - m_{1}y_{1f}}{m_{2}}
+\end{cases}\]</span>
 <p>For conservation of energy we get the one equation below <span class="math display">\[
 \frac{m_{1}}{2} \left(x_{1i}^{2} + y_{1i}^{{2}} \right)\ +\ \frac{m_{2}}{2} \left(x_{2i}^{2} + y_{2i}^{{2}} \right)\
 =\ \frac{m_{1}}{2} \left(x_{1f}^{2} + y_{1f}^{{2}} \right)\ +\ \frac{m_{2}}{2} \left(x_{2f}^{2} + y_{2f}^{{2}} \right)
 \]</span></p>
+<p>Let’s substitue <span class="math inline">\(x_{2f}^{2} + y_{2f}^{{2}}\)</span> for <span class="math inline">\(r^{2}\)</span> and get <span class="math display">\[
+\frac{m_{1}}{2} \left(x_{1i}^{2} + y_{1i}^{{2}} \right)\ +\ \frac{m_{2}}{2} \left(x_{2i}^{2} + y_{2i}^{{2}} \right)\
+=\ \frac{m_{1}}{2} \left(x_{1f}^{2} + y_{1f}^{{2}} \right)\ +\ \frac{m_{2}}{2} \left( r^{2} \right)
+\]</span></p>
+<p>Solve for <span class="math inline">\(r\)</span> and we get <span class="math display">\[
+r = \sqrt{\frac{m_{1} \left(x_{1i}^{2} + y_{1i}^{{2}} \right)\ +\ m_{2} \left(x_{2i}^{2} + y_{2i}^{{2}} \right)\ -\ m_{1f} \left(x_{1f}^{2} + y_{1f}^{{2}} \right)}{m_{2}}}
+\]</span></p>
+<p>Remember that we want one of them to go into a circular orbit then we can set <span class="math inline">\(m_{1}\)</span> be that particle setting <span class="math inline">\(x_{1f}\)</span> to be the orbital velocity and <span class="math inline">\(y_{1f}\)</span> to be zero and then solve for the two equations.</p>
+<p>In mathematica we can use its graphics command to see how the final state changes as we move <span class="math inline">\(m1\)</span>.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="picture5-1.png" class="img-fluid figure-img"></p>
+<figcaption>the code</figcaption>
+</figure>
+</div>
+<p>and if we execute the program we get pictures like below.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="picture5-2.png" class="img-fluid figure-img"></p>
+<figcaption>rendered in mathematica</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="picture5-3.png" class="img-fluid figure-img"></p>
+<figcaption>rendered in mathematica</figcaption>
+</figure>
+</div>
 
 
 </section>

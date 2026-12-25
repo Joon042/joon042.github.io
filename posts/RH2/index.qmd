@@ -19,24 +19,23 @@ dollar bounty on the hypothesis, provides us with a translated version of the
 manuscript: [here(eng)](https://www.claymath.org/wp-content/uploads/2023/04/Wilkins-translation.pdf).  
 For the general page about this manuscript on the CMI webstie, look [here](https://www.claymath.org/collections/riemanns-1859-manuscript/)
 
-Now, because it is so old, there are quirks of the paper. One is that instead of writing $t^{2}$ Riemann
-writes $tt$, and the translator and CMI seems to keep that notation out of
-authenticity or staying true to the original manuscript. So, whenever there is
-a doubled up variable in the manuscript I will just write $(\text{that variable})^{2}$, 
-for the sake of legibility.  
-Next, Riemann follows Gauss in using the $\Pi$ function as the extention to the
+Now, because it is so old, there are quirks of the paper.  
+One is that instead of writing $t^{2}$ Riemann writes $tt$, and the translator
+and CMI seems to keep that notation out of authenticity or staying true to the
+original manuscript. So, whenever there is a doubled up variable in the
+manuscript I will just write $(\text{that variable})^{2}$, for the sake of legibility.  
+Second is that Riemann follows Gauss in using the $\Pi$ function as the extention to the
 factorial instead of the nowadays common $\Gamma$. The difference is that
 $\Gamma (n) = (n - 1)!$ for non-negative integers $n$ and $\Pi (n) = n!$.
 Where $n!$ is the usual factorial, so basically they're the same function
-except that one is the shifted version of the other.  
-With that in mind let's get right into the paper.
+except that one is the shifted version of the other. With that in mind let's get right into the paper.
 
 # Riemann 1859
 
 This manuscript is remarkably short totalling in at about 9 pages, making it
 very dense and terse about its subject. So this post is here to introduce
 basically what Riemann was doing in his paper.  
-An exposition of what is written sotospeak.
+With an exposition of what is written sotospeak.
 
 ## page 1
 After giving his regards, Riemann immediately jumps to the point.  
@@ -55,6 +54,26 @@ equation below out of the blue.
 $$
 \int_{0}^{\infty} e^{-nx}x^{s - 1} \,dx = \frac{\Pi(s - 1)}{n^{s}}
 $$
-Before moving to page 2, I, unlike Riemann, would like to show one of the
-ways to get from one side of that equation to the other.
+Before moving to page 2, I, unlike Riemann, would like to give a more detailed
+explanation, or justification, of the results stated.
+
+## page 3
+
+
+## page 4
+
+
+## page 5
+
+
+## page 6
+
+
+## page 7
+
+
+## page 8
+
+
+## page 9
 

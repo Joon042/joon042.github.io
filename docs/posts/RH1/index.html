@@ -353,7 +353,7 @@ z! := \lim\limits_{N \to \infty} \frac{N!(N + 1)^{z}}{(z + 1)(z + 2)(z + 3) \cdo
 &amp;= \lim\limits_{N \to \infty} \frac{N}{N + 1} \int_{0}^{N + 1} u^{z} \left(1 - \frac{u}{N + 1} \right)^{N - 1} \,du
 \end{align*}\]</span></p>
 <p>At this point we might as well be done.<br>
-Intuitively, that limit and integral should literally be the famous gamma/pi integral formula <span class="math display">\[
+Intuitively, that limit and integral should literally be the famous integral formula <span class="math display">\[
 \int_{0}^{\infty} u^{z}e^{-u} \,du
 \]</span> which remember is Guass’s <span class="math inline">\(\Pi\)</span> extension, and the common gamma is shifted to the right one unit.<br>
 Hence, it’s formula is, finally finally we get here, <span class="math display">\[
@@ -386,7 +386,7 @@ substitute <span class="math inline">\(\frac{u}{N + 1}\)</span> for <span class=
 exponentiate both sides by <span class="math inline">\(N - 1\)</span> to get <span class="math display">\[
 \left(1 - \frac{u}{N + 1} \right)^{N - 1} \leq e^{-u\frac{N - 1}{N + 1}}
 \]</span><br>
-Now remember that <span class="math display">\[
+Now remember that for any given positive real number <span class="math inline">\(u\)</span>, <span class="math display">\[
 u^{z} \leq u^{\Re(z)}
 \]</span><br>
 Where <span class="math inline">\(\Re(z)\)</span> is the real part and <span class="math inline">\(\Im\)</span> the imaginary part of <span class="math inline">\(z\)</span>. This is because <span class="math display">\[

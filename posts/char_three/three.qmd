@@ -1,5 +1,5 @@
 ---
-title: "Chariklo"
+title: "Chariklo 3"
 author: "Hyun Joon"
 date: "2026-11-10"
 categories: ["chariklo"]

@@ -1,0 +1,10 @@
+---
+title: "Chariklo 6"
+author: "Hyun Joon"
+date: "2026-12-25"
+categories: ["chariklo"]
+format: html
+---
+
+# Concerns on Energy
+In previous posts we got some equations to model the collision of particles.
